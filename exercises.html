@@ -159,6 +159,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#תרגיל-42-מיון" id="toc-תרגיל-42-מיון" class="nav-link" data-scroll-target="#תרגיל-42-מיון">תרגיל 42 – מיון</a></li>
   <li><a href="#תרגיל-43-שנה-אחרי-שנה" id="toc-תרגיל-43-שנה-אחרי-שנה" class="nav-link" data-scroll-target="#תרגיל-43-שנה-אחרי-שנה">תרגיל 43 – שנה אחרי שנה</a></li>
   <li><a href="#תרגיל-44-בונוס-ים-המלח" id="toc-תרגיל-44-בונוס-ים-המלח" class="nav-link" data-scroll-target="#תרגיל-44-בונוס-ים-המלח">תרגיל 44 – בונוס: ים המלח</a></li>
+  <li><a href="#תרגיל-45-מודול-משלכם" id="toc-תרגיל-45-מודול-משלכם" class="nav-link" data-scroll-target="#תרגיל-45-מודול-משלכם">תרגיל 45 – מודול משלכם</a></li>
   </ul></li>
   <li><a href="#נספח-התקנת-סביבת-העבודה" id="toc-נספח-התקנת-סביבת-העבודה" class="nav-link" data-scroll-target="#נספח-התקנת-סביבת-העבודה">נספח: התקנת סביבת העבודה</a>
   <ul class="collapse">
@@ -4568,6 +4569,73 @@ distance(1, 1, 4, 5)     5</code></pre></li>
 </ol>
 <p><strong>להגשה:</strong> התוכנית בקובץ <code>ex44_dead_sea.py</code>. בקובץ התשובות – מה קרה בסעיף 2, ההסבר מסעיף 4, והתשובות לסעיפים 5 ו-6.</p>
 </section>
+<section id="תרגיל-45-מודול-משלכם" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-45-מודול-משלכם">תרגיל 45 – מודול משלכם</h2>
+<p>אפשר לעשות את התרגיל הזה כבר אחרי תרגיל 41.</p>
+<p>בתרגילים 40 עד 44 העתקתם את אותן פונקציות מקובץ לקובץ. זה לא נוח: אם מוצאים טעות בפונקציה, צריך לתקן אותה בכל הקבצים. במקום להעתיק, אפשר לשמור את הפונקציות בקובץ אחד, ולהשתמש בהן מכל תוכנית אחרת. קובץ כזה נקרא <strong>מודול</strong>. כבר השתמשתם במודול שמגיע עם פייתון:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb330"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb330-1"><a href="#cb330-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<span id="cb330-2"><a href="#cb330-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb330-3"><a href="#cb330-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(random.random())</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="חלק-א-מודול-ראשון" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-מודול-ראשון">חלק א: מודול ראשון</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><p>צרו קובץ בשם הבא, באותה תיקייה שבה נמצאים קובצי הנתונים, והעתיקו אליו את הפונקציות מתרגילים 40 ו-41: קריאת הקובץ, הפירוק של שורה, המפלס הכי נמוך, הכי גבוה, והממוצע.</p>
+<pre class="text"><code>kinneret_tools.py</code></pre>
+<p>בקובץ הזה יש רק פונקציות, בלי קוד שקורא להן.</p></li>
+<li><p>בקובץ הבא, באותה תיקייה, כתבו תוכנית שמשתמשת בפונקציות של המודול:</p>
+<pre class="text"><code>ex45_stats.py</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb333"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb333-1"><a href="#cb333-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> kinneret_tools</span>
+<span id="cb333-2"><a href="#cb333-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb333-3"><a href="#cb333-3" aria-hidden="true" tabindex="-1"></a>measurements <span class="op">=</span> kinneret_tools.read_measurements(<span class="st">"kinneret.csv"</span>)</span>
+<span id="cb333-4"><a href="#cb333-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(kinneret_tools.lowest(measurements))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>אם בפונקציות שלכם יש שמות אחרים, השתמשו בשמות שלכם.</p></li>
+<li><p>אפשר גם לייבא רק פונקציות מסוימות, ואז לקרוא להן בלי שם המודול לפני השם שלהן:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb334"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb334-1"><a href="#cb334-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> kinneret_tools <span class="im">import</span> read_measurements, lowest</span>
+<span id="cb334-2"><a href="#cb334-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb334-3"><a href="#cb334-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(lowest(read_measurements(<span class="st">"kinneret.csv"</span>)))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>הוסיפו לתוכנית הדפסה של המפלס הכי גבוה ושל הממוצע, פעם בכל אחת משתי הדרכים.</p></li>
+<li><p>אחרי ההרצה, ייתכן שתופיע בתיקייה תיקייה חדשה, בשם הבא. פייתון שומר בה גרסה מוכנה מראש של המודול, כדי שהטעינה הבאה תהיה מהירה יותר. אפשר להתעלם ממנה.</p>
+<pre class="text"><code>__pycache__</code></pre></li>
+</ol>
+<p><strong>להגשה:</strong> הקבצים <code>kinneret_tools.py</code> ו-<code>ex45_stats.py</code> שכתבתם.</p>
+</section>
+<section id="חלק-ב-קוד-שרץ-בזמן-הייבוא" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-קוד-שרץ-בזמן-הייבוא">חלק ב: קוד שרץ בזמן הייבוא</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><p>הוסיפו לסוף המודול שורה שבודקת את אחת הפונקציות, למשל:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb336"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb336-1"><a href="#cb336-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"test:"</span>, parse_line(<span class="st">"24/11/2026, -213.735"</span>))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>לפני שמריצים, נחשו: מה יודפס כשמריצים את התוכנית מחלק א, שמייבאת את המודול? הריצו ובדקו.</p></li>
+<li><p>כדי ששורת הבדיקה תרוץ רק כשמריצים את המודול עצמו, ולא כשמייבאים אותו, מכניסים אותה לתנאי הבא:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb337"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb337-1"><a href="#cb337-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="va">__name__</span> <span class="op">==</span> <span class="st">"__main__"</span>:</span>
+<span id="cb337-2"><a href="#cb337-2" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"test:"</span>, parse_line(<span class="st">"24/11/2026, -213.735"</span>))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>הריצו פעם אחת את התוכנית מחלק א, ופעם אחת את המודול עצמו. מה הודפס בכל פעם?</p></li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הניחוש מסעיף 2, מה הודפס, ומה הודפס בכל אחת משתי ההרצות בסעיף 3.</p>
+</section>
+<section id="חלק-ג-איפה-פייתון-מחפש" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-איפה-פייתון-מחפש">חלק ג: איפה פייתון מחפש</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><strong>בלי בינה מלאכותית:</strong> העתיקו את התוכנית מחלק א לתיקייה אחרת, בלי המודול, והריצו אותה משם. מה הודעת השגיאה?</li>
+<li>שאלו כלי בינה מלאכותית איפה פייתון מחפש מודולים כשכותבים פקודת ייבוא, ולמה הוא מצא את המודול של הספרייה האקראית, למרות שהוא לא נמצא בתיקייה שלכם.</li>
+<li><strong>בלי בינה מלאכותית:</strong> כתבו מחדש את התוכנית של ים המלח מתרגיל 44, כך שתייבא את הפונקציות מהמודול, במקום להעתיק אותן.</li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex45_dead_sea.py</code> שכתבתם. בקובץ התשובות – הודעת השגיאה מסעיף 1, וההסבר מסעיף 2 במילים שלכם.</p>
+</section>
+<section id="בדקו-את-עצמכם-14" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-14">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>מה ההבדל בין שתי השורות הבאות? איך קוראים לפונקציה אחרי כל אחת מהן?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb338"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb338-1"><a href="#cb338-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> kinneret_tools</span>
+<span id="cb338-2"><a href="#cb338-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> kinneret_tools <span class="im">import</span> lowest</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>במודול יש שורת הדפסה שאינה בתוך פונקציה, ואינה בתוך התנאי מחלק ב. תוכנית מייבאת את המודול פעמיים. כמה פעמים תודפס השורה?</p></li>
+<li><p>מצאתם טעות בפונקציה שבמודול, ותיקנתם אותה. באילו קבצים עוד צריך לתקן אותה?</p></li>
+</ol>
+</section>
+</section>
 </section>
 <section id="נספח-התקנת-סביבת-העבודה" class="level1">
 <h1>נספח: התקנת סביבת העבודה</h1>
@@ -4601,10 +4669,10 @@ Add to PATH</code></pre></li>
 <li><p>פתחו חלון חדש של הטרמינל של חלונות. מקישים על מקש חלונות, מקלידים את המילה הבאה ולוחצים על אנטר:</p>
 <pre class="text"><code>powershell</code></pre></li>
 <li><p>הקלידו את הפקודה הבאה, שמתקינה את הגרסה האחרונה של פייתון:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb335"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb335-1"><a href="#cb335-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb344"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb344-1"><a href="#cb344-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אם נשאלתם שאלות בזמן ההתקנה, למשל האם להוסיף תיקייה למשתנה הסביבה, ענו כן.</p></li>
 <li><p>סגרו את חלון הטרמינל, פתחו חלון חדש, והקלידו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb336"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb336-1"><a href="#cb336-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb345"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb345-1"><a href="#cb345-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמורה להופיע שורה כמו זו:</p>
 <pre class="text"><code>Python 3.15.0</code></pre></li>
 </ol>
@@ -4661,9 +4729,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ה-בדיקה-סופית" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ה-בדיקה-סופית">חלק ה: בדיקה סופית</h3>
 <p>בטרמינל שבתוך העורך, הריצו את שלוש הפקודות הבאות, אחת אחרי השנייה:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb348"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb348-1"><a href="#cb348-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb348-2"><a href="#cb348-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb348-3"><a href="#cb348-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb357"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb357-1"><a href="#cb357-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb357-2"><a href="#cb357-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb357-3"><a href="#cb357-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה, ולא הודעת שגיאה.</p>
 <section id="רשימת-בדיקה" class="level4">
 <h4 class="anchored" data-anchor-id="רשימת-בדיקה">רשימת בדיקה</h4>
@@ -4680,7 +4748,7 @@ Add to PATH</code></pre></li>
 <section id="הערה-חשובה" class="level3">
 <h3 class="anchored" data-anchor-id="הערה-חשובה">הערה חשובה</h3>
 <p>אם שם המשתמש שלכם בחלונות כתוב בעברית או מכיל רווחים, ספרו למרצה. זה עלול לגרום לבעיות בהמשך, ועדיף לטפל בזה עכשיו. כדי לבדוק, הריצו בטרמינל:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb349"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb349-1"><a href="#cb349-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb358"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb358-1"><a href="#cb358-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="דרך-ב-התקנה-בפקודה-אחת-מתוך-עורך-הקוד" class="level2">
@@ -4709,11 +4777,11 @@ Add to PATH</code></pre></li>
 <p>אם מופיע שם אחר, למשל באש, לחצו על החץ הקטן שליד סימן הפלוס בחלון הטרמינל, ובחרו:</p>
 <pre class="text"><code>PowerShell</code></pre></li>
 <li><p>בדקו שכלי ההתקנה קיים:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb352"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb352-1"><a href="#cb352-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb361"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb361-1"><a href="#cb361-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמור להופיע מספר גרסה. אם מופיעה הודעה שהפקודה לא מוכרת, התקינו מהחנות של מיקרוסופט את האפליקציה הבאה, ונסו שוב:</p>
 <pre class="text"><code>App Installer</code></pre></li>
 <li><p>העתיקו את הפקודה הבאה לטרמינל, ולחצו על אנטר:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb354"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb354-1"><a href="#cb354-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb363"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb363-1"><a href="#cb363-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><p>ההתקנה לוקחת כמה דקות. בזמן ההתקנה של גיט, חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p></li>
 <li><p>בסוף, הפקודה מדפיסה את הגרסאות של כל הכלים. אם מופיעה שורה עם המילה הבאה, קראו מה כתוב בה:</p>
@@ -4739,9 +4807,9 @@ Add to PATH</code></pre></li>
 <ol type="1">
 <li><p>בעורך, פתחו טרמינל חדש. הפעם, בצד ימין של חלון הטרמינל אמור להופיע השם "באש".</p></li>
 <li><p>הריצו את שלוש הפקודות הבאות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb357"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb357-1"><a href="#cb357-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb357-2"><a href="#cb357-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb357-3"><a href="#cb357-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb366"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb366-1"><a href="#cb366-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb366-2"><a href="#cb366-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb366-3"><a href="#cb366-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה. גרסת פייתון צריכה להיות 3.12 או חדשה יותר.</p></li>
 <li><p>ודאו גם שכל הבדיקות מרשימת הבדיקה שבסוף דרך א עוברות.</p></li>
 </ol>
@@ -4752,23 +4820,23 @@ Add to PATH</code></pre></li>
 <p>זו אותה התקנה, בלי הסקריפט. השתמשו בה רק אם הסקריפט לא עבד, או אם אתם רוצים לראות כל שלב בנפרד. הריצו כל פקודה בנפרד בטרמינל של העורך, וחכו שתסתיים לפני הפקודה הבאה. אם כלי ההתקנה שואל אם אתם מסכימים לתנאי השימוש, הקלידו את האות Y ולחצו על אנטר.</p>
 <ol type="1">
 <li><p>פייתון. הפקודה מתקינה את פייתון רק עבור המשתמש שלכם, ומוסיפה אותו לנתיב החיפוש של הפקודות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb358"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb358-1"><a href="#cb358-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb367"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb367-1"><a href="#cb367-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>גיט לחלונות, עם ההגדרות של הקורס. חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb359"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb359-1"><a href="#cb359-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb368"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb368-1"><a href="#cb368-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>התוסף של פייתון לעורך:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb360"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb360-1"><a href="#cb360-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb369"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb369-1"><a href="#cb369-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>סגרו את העורך לגמרי ופתחו אותו מחדש.</p></li>
 <li><p>הגדירו את "גיט באש" כטרמינל ברירת המחדל בעורך, כמו בסעיף 3 של חלק ד בדרך א.</p></li>
 </ol>
 <p>אם גם עורך הקוד עצמו לא הותקן, אפשר להתקין אותו באותה דרך, מחלון של הטרמינל של חלונות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb361"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb361-1"><a href="#cb361-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb370"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb370-1"><a href="#cb370-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="אם-משהו-לא-עובד-1" class="level3">
 <h3 class="anchored" data-anchor-id="אם-משהו-לא-עובד-1">אם משהו לא עובד</h3>
 <section id="פייתון-מדפיס-גרסה-ישנה" class="level4">
 <h4 class="anchored" data-anchor-id="פייתון-מדפיס-גרסה-ישנה">פייתון מדפיס גרסה ישנה</h4>
 <p>כנראה שמותקנת אצלכם גרסה ישנה של פייתון, וחלונות מוצא אותה לפני הגרסה החדשה. הפקודה הבאה, בטרמינל של חלונות, מציגה את כל הגרסאות שחלונות מוצא, לפי הסדר שבו הוא מחפש:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb362"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb362-1"><a href="#cb362-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb371"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb371-1"><a href="#cb371-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אפשר להסיר את הגרסה הישנה בהגדרות של חלונות, בדף של האפליקציות המותקנות. אם אתם לא בטוחים מה להסיר, היעזרו במרצה.</p>
 </section>
 <section id="מופיעה-הודעה-שמציעה-להתקין-פייתון-מהחנות" class="level4">
@@ -4807,9 +4875,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ג-בדיקה-1" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ג-בדיקה-1">חלק ג: בדיקה</h3>
 <p>בטרמינל שבתחתית העורך, הריצו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb368"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb368-1"><a href="#cb368-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb368-2"><a href="#cb368-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb368-3"><a href="#cb368-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb377"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb377-1"><a href="#cb377-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb377-2"><a href="#cb377-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb377-3"><a href="#cb377-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>שתי הפקודות הראשונות צריכות להדפיס מספר גרסה. הפקודה האחרונה מדפיסה את התיקייה שבה אתם עובדים.</p>
 </section>
 <section id="חלק-ד-מה-שונה-מהתרגילים" class="level3">
