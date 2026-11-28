@@ -1,18 +1,15 @@
 # מבוא למדעי המחשב ושפת Python
 
-## המפגשים
+## אתר הקורס
 
-<div dir="rtl">
+**[אתר הקורס](https://nadavaharoni.github.io/intro-cs-python/)**
 
-| מפגש | נושא |
-|---|---|
-| 1 | [סביבת העבודה, הטרמינל, והתוכנית הראשונה](lessons/01-environment/README.md) |
-| 2 | [משתנים, טיפוסים וביטויים](lessons/02-variables/README.md) |
-| 3 | [תנאים](lessons/03-conditions/README.md) |
+- [התרגילים](https://nadavaharoni.github.io/intro-cs-python/exercises.html) – כל התרגילים של הקורס, בקובץ אחד.
+  הקובץ המקורי הוא [exercises.md](exercises.md), שממנו נוצר דף האינטרנט.
 
-</div>
+## מה יש במאגר
 
-## חומרי עזר
-
-- [דף עזר לפקודות הטרמינל](reference/bash-cheatsheet.md)
-- [בוחני תרגול](quizzes/README.md)
+- בתיקייה `examples` – קוד שנכתב בשיעורים.
+- בתיקייה `quizzes` – [בוחני תרגול](quizzes/README.md).
+- בתיקייה `reference` – [דף עזר לפקודות הטרמינל](reference/bash-cheatsheet.md).
+- בתיקייה `setup` – סקריפט ההתקנה של סביבת העבודה.
