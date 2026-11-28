@@ -146,6 +146,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#תרגיל-35-חשבון-גיטהאב-וקופיילוט" id="toc-תרגיל-35-חשבון-גיטהאב-וקופיילוט" class="nav-link" data-scroll-target="#תרגיל-35-חשבון-גיטהאב-וקופיילוט">תרגיל 35 – חשבון גיטהאב וקופיילוט</a></li>
   <li><a href="#תרגיל-36-עבודה-עם-בינה-מלאכותית" id="toc-תרגיל-36-עבודה-עם-בינה-מלאכותית" class="nav-link" data-scroll-target="#תרגיל-36-עבודה-עם-בינה-מלאכותית">תרגיל 36 – עבודה עם בינה מלאכותית</a></li>
   </ul></li>
+  <li><a href="#פונקציות" id="toc-פונקציות" class="nav-link" data-scroll-target="#פונקציות">פונקציות</a>
+  <ul class="collapse">
+  <li><a href="#תרגיל-37-פונקציה-ראשונה-חזקה" id="toc-תרגיל-37-פונקציה-ראשונה-חזקה" class="nav-link" data-scroll-target="#תרגיל-37-פונקציה-ראשונה-חזקה">תרגיל 37 – פונקציה ראשונה: חזקה</a></li>
+  <li><a href="#תרגיל-38-שורש-ריבועי" id="toc-תרגיל-38-שורש-ריבועי" class="nav-link" data-scroll-target="#תרגיל-38-שורש-ריבועי">תרגיל 38 – שורש ריבועי</a></li>
+  </ul></li>
   <li><a href="#נספח-התקנת-סביבת-העבודה" id="toc-נספח-התקנת-סביבת-העבודה" class="nav-link" data-scroll-target="#נספח-התקנת-סביבת-העבודה">נספח: התקנת סביבת העבודה</a>
   <ul class="collapse">
   <li><a href="#דרך-א-התקנה-מהאתרים-של-הכלים" id="toc-דרך-א-התקנה-מהאתרים-של-הכלים" class="nav-link" data-scroll-target="#דרך-א-התקנה-מהאתרים-של-הכלים">דרך א – התקנה מהאתרים של הכלים</a></li>
@@ -178,13 +183,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>עודכן לאחרונה: 01.11.2026</strong></p>
+<p><strong>עודכן לאחרונה: 29.11.2026</strong></p>
 <p>התרגילים של הקורס מרוכזים בקובץ הזה. המטלות ב-Moodle יהיו מתוך הקובץ הזה, למשל "תרגילים 1 עד 11".</p>
 <p>הקובץ יעודכן במהלך הסמסטר.</p>
 <section id="הנחיות-כלליות" class="level1">
 <h1>הנחיות כלליות</h1>
 <ul>
-<li><p>בכל מפגש עובדים על קבוצה של תרגילים. תרגילים שמסומנים בכותרת שלהם כבונוס אינם חובה. הם מיועדים למי שסיים את השאר.</p></li>
 <li><p>שמרו את כל הקבצים של הקורס בתיקיית הקורס שתיצרו בתרגיל 2, בתיקייה נפרדת לכל מפגש.</p></li>
 <li><p>את הפתרונות מגישים במטלה ב-Moodle. יש להעלות את הקבצים עצמם, ולא צילומי מסך של קוד.</p></li>
 <li><p>בכל תרגיל כתוב מה מגישים ובאיזה קובץ: ליד השאלה עצמה, או בסוף התרגיל. יש להגיש את הקבצים בשמות האלו.</p></li>
@@ -3848,6 +3852,285 @@ Good job</code></pre>
 </section>
 </section>
 </section>
+<section id="פונקציות" class="level1">
+<h1>פונקציות</h1>
+<p>פונקציה היא קטע קוד שנותנים לו שם. כותבים אותו פעם אחת, ומשתמשים בו כמה פעמים שרוצים. כבר השתמשתם בפונקציות שמגיעות עם פייתון, למשל:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb253"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb253-1"><a href="#cb253-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"hello"</span>)</span>
+<span id="cb253-2"><a href="#cb253-2" aria-hidden="true" tabindex="-1"></a><span class="bu">len</span>(<span class="st">"hello"</span>)</span>
+<span id="cb253-3"><a href="#cb253-3" aria-hidden="true" tabindex="-1"></a><span class="bu">int</span>(<span class="st">"35"</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>בתרגילים הבאים תכתבו פונקציות בעצמכם.</p>
+<section id="תרגיל-37-פונקציה-ראשונה-חזקה" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-37-פונקציה-ראשונה-חזקה">תרגיל 37 – פונקציה ראשונה: חזקה</h2>
+<p>הנה פונקציה שמחשבת חזקה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb254"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb254-1"><a href="#cb254-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> power(base, exponent):</span>
+<span id="cb254-2"><a href="#cb254-2" aria-hidden="true" tabindex="-1"></a>    result <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb254-3"><a href="#cb254-3" aria-hidden="true" tabindex="-1"></a>    i <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb254-4"><a href="#cb254-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> i <span class="op">&lt;</span> exponent:</span>
+<span id="cb254-5"><a href="#cb254-5" aria-hidden="true" tabindex="-1"></a>        result <span class="op">=</span> result <span class="op">*</span> base</span>
+<span id="cb254-6"><a href="#cb254-6" aria-hidden="true" tabindex="-1"></a>        i <span class="op">=</span> i <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb254-7"><a href="#cb254-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> result</span>
+<span id="cb254-8"><a href="#cb254-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb254-9"><a href="#cb254-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb254-10"><a href="#cb254-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="dv">2</span>, <span class="dv">10</span>))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li><p>המילה הבאה מתחילה הגדרה של פונקציה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb255"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb255-1"><a href="#cb255-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>אחריה בא שם הפונקציה, ובסוגריים <strong>הפרמטרים</strong>: המשתנים שמקבלים את הערכים שנותנים לפונקציה כשקוראים לה.</p></li>
+<li><p>השורות המוזחות הן גוף הפונקציה. הן לא רצות כשמגדירים את הפונקציה, אלא רק כשקוראים לה.</p></li>
+<li><p>המילה הבאה מסיימת את הפונקציה, ומחזירה ערך למי שקרא לה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb256"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb256-1"><a href="#cb256-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>השורה האחרונה בתוכנית <strong>קוראת</strong> לפונקציה: הערך 2 נכנס לפרמטר הראשון, והערך 10 לשני. הערך שהפונקציה מחזירה מודפס.</p></li>
+</ul>
+<section id="חלק-א-מה-יודפס-1" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-מה-יודפס-1">חלק א: מה יודפס?</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><p>העתיקו את הפונקציה לקובץ הבא:</p>
+<pre class="text"><code>ex37_power.py</code></pre></li>
+<li><p>בסוף הקובץ, במקום שורת ההדפסה שבדוגמה, כתבו את השורות הבאות. לפני שמריצים, נחשו מה כל שורה תדפיס.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb258"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb258-1"><a href="#cb258-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="dv">2</span>, <span class="dv">10</span>))</span>
+<span id="cb258-2"><a href="#cb258-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="dv">3</span>, <span class="dv">4</span>))</span>
+<span id="cb258-3"><a href="#cb258-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="dv">10</span>, <span class="dv">3</span>))</span>
+<span id="cb258-4"><a href="#cb258-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="dv">5</span>, <span class="dv">0</span>))</span>
+<span id="cb258-5"><a href="#cb258-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="fl">2.5</span>, <span class="dv">2</span>))</span>
+<span id="cb258-6"><a href="#cb258-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="dv">2</span>, <span class="op">-</span><span class="dv">1</span>))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>אחת התוצאות לא נכונה מבחינה מתמטית. איזו? למה הפונקציה מחזירה אותה?</p></li>
+<li><p>הוסיפו לקובץ שורות שמשוות כל אחת מהתוצאות לחזקה בעזרת שני כוכבים, למשל:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb259"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb259-1"><a href="#cb259-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power(<span class="dv">3</span>, <span class="dv">4</span>), <span class="dv">3</span> <span class="op">**</span> <span class="dv">4</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הניחוש והתוצאה לכל שורה, והתשובה לסעיף 3. בקובץ <code>ex37_power.py</code> – הפונקציה והשורות מסעיפים 2 ו-4.</p>
+</section>
+<section id="חלק-ב-להחזיר-או-להדפיס" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-להחזיר-או-להדפיס">חלק ב: להחזיר או להדפיס?</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>הנה גרסה אחרת של הפונקציה. במקום להחזיר את התוצאה, היא מדפיסה אותה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb260"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb260-1"><a href="#cb260-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> power_print(base, exponent):</span>
+<span id="cb260-2"><a href="#cb260-2" aria-hidden="true" tabindex="-1"></a>    result <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb260-3"><a href="#cb260-3" aria-hidden="true" tabindex="-1"></a>    i <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb260-4"><a href="#cb260-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> i <span class="op">&lt;</span> exponent:</span>
+<span id="cb260-5"><a href="#cb260-5" aria-hidden="true" tabindex="-1"></a>        result <span class="op">=</span> result <span class="op">*</span> base</span>
+<span id="cb260-6"><a href="#cb260-6" aria-hidden="true" tabindex="-1"></a>        i <span class="op">=</span> i <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb260-7"><a href="#cb260-7" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(result)</span>
+<span id="cb260-8"><a href="#cb260-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb260-9"><a href="#cb260-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb260-10"><a href="#cb260-10" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> power_print(<span class="dv">2</span>, <span class="dv">3</span>)</span>
+<span id="cb260-11"><a href="#cb260-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"x ="</span>, x)</span>
+<span id="cb260-12"><a href="#cb260-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(power_print(<span class="dv">2</span>, <span class="dv">3</span>) <span class="op">+</span> <span class="dv">1</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li>נחשו מה יודפס, ורק אחר כך הריצו.</li>
+<li>מה הערך שנשמר במשתנה? מאיפה הוא הגיע?</li>
+<li>למה השורה האחרונה נכשלה?</li>
+<li>הסבירו במילים שלכם את ההבדל בין פונקציה שמחזירה ערך לבין פונקציה שמדפיסה אותו. מתי צריך את כל אחת מהן?</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הניחושים, התוצאות והתשובות לסעיפים 2 עד 4.</p>
+</section>
+<section id="חלק-ג-ממיר-אנלוגי-דיגיטלי" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-ממיר-אנלוגי-דיגיטלי">חלק ג: ממיר אנלוגי-דיגיטלי</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<p>ממיר אנלוגי-דיגיטלי של n ביטים מחלק את טווח המתח לשתיים בחזקת n רמות. גודל הצעד הוא מתח הייחוס חלקי מספר הרמות.</p>
+<p>כתבו תוכנית בקובץ הבא, שמשתמשת בפונקציה מחלק א:</p>
+<pre class="text"><code>ex37_adc.py</code></pre>
+<ol type="1">
+<li>התוכנית מבקשת מתח ייחוס בוולטים, ומדפיסה טבלה: לכל מספר ביטים מ-1 עד 12, מספר הרמות וגודל הצעד במיליוולט, עם שלוש ספרות אחרי הנקודה.</li>
+<li>השתמשו בלולאה, ובכל סיבוב קראו לפונקציה. אל תשתמשו בשני כוכבים.</li>
+</ol>
+<p>כמה שורות מתוך הפלט, עבור מתח ייחוס של 5 וולט:</p>
+<pre class="text"><code>Reference voltage (V): 5
+...
+8 bits: 256 levels, step 19.531 mV
+...
+10 bits: 1024 levels, step 4.883 mV
+...
+12 bits: 4096 levels, step 1.221 mV</code></pre>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex37_adc.py</code>.</p>
+</section>
+<section id="חלק-ד-חזקה-שלילית" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ד-חזקה-שלילית">חלק ד: חזקה שלילית</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><p>בקשו מכלי בינה מלאכותית לתקן את הפונקציה כך שתעבוד גם עם מעריך שלילי.</p></li>
+<li><p><strong>בלי בינה מלאכותית:</strong> בדקו את הפונקציה המתוקנת עם הקלטים הבאים, והשוו לחזקה בעזרת שני כוכבים:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb263"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb263-1"><a href="#cb263-1" aria-hidden="true" tabindex="-1"></a>power(<span class="dv">2</span>, <span class="op">-</span><span class="dv">1</span>)</span>
+<span id="cb263-2"><a href="#cb263-2" aria-hidden="true" tabindex="-1"></a>power(<span class="dv">2</span>, <span class="op">-</span><span class="dv">3</span>)</span>
+<span id="cb263-3"><a href="#cb263-3" aria-hidden="true" tabindex="-1"></a>power(<span class="dv">10</span>, <span class="op">-</span><span class="dv">2</span>)</span>
+<span id="cb263-4"><a href="#cb263-4" aria-hidden="true" tabindex="-1"></a>power(<span class="dv">2</span>, <span class="dv">0</span>)</span>
+<span id="cb263-5"><a href="#cb263-5" aria-hidden="true" tabindex="-1"></a>power(<span class="dv">2</span>, <span class="dv">5</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>הוסיפו הערה ליד כל שורה שהשתנתה, שמסבירה במילים שלכם מה היא עושה.</p></li>
+</ol>
+<p><strong>להגשה:</strong> הפונקציה המתוקנת, עם ההערות ועם שורות הבדיקה, בקובץ <code>ex37_negative.py</code>.</p>
+</section>
+<section id="בדקו-את-עצמכם-7" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-7">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>מה יודפס?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb264"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb264-1"><a href="#cb264-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> double(n):</span>
+<span id="cb264-2"><a href="#cb264-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> n <span class="op">*</span> <span class="dv">2</span></span>
+<span id="cb264-3"><a href="#cb264-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb264-4"><a href="#cb264-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb264-5"><a href="#cb264-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(double(double(<span class="dv">3</span>)))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>כמה פעמים רצה הלולאה בתוך הפונקציה, בקריאה הבאה?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb265"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb265-1"><a href="#cb265-1" aria-hidden="true" tabindex="-1"></a>power(<span class="dv">7</span>, <span class="dv">3</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>בתוכנית הבאה, האם הלולאה שבתוך הפונקציה רצה? למה?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb266"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb266-1"><a href="#cb266-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> power(base, exponent):</span>
+<span id="cb266-2"><a href="#cb266-2" aria-hidden="true" tabindex="-1"></a>    result <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb266-3"><a href="#cb266-3" aria-hidden="true" tabindex="-1"></a>    i <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb266-4"><a href="#cb266-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> i <span class="op">&lt;</span> exponent:</span>
+<span id="cb266-5"><a href="#cb266-5" aria-hidden="true" tabindex="-1"></a>        result <span class="op">=</span> result <span class="op">*</span> base</span>
+<span id="cb266-6"><a href="#cb266-6" aria-hidden="true" tabindex="-1"></a>        i <span class="op">=</span> i <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb266-7"><a href="#cb266-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> result</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+</ol>
+</section>
+</section>
+<section id="תרגיל-38-שורש-ריבועי" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-38-שורש-ריבועי">תרגיל 38 – שורש ריבועי</h2>
+<p>את השורש הריבועי אפשר לחשב בעזרת חזקה של חצי. אבל איך המחשב מחשב אותו? יש לכך כמה שיטות. אחת העתיקות שבהן היא <strong>השיטה הבבלית</strong>:</p>
+<ol type="1">
+<li>מתחילים מניחוש כלשהו, למשל חצי מהמספר.</li>
+<li>אם הניחוש גדול מדי, אז המספר חלקי הניחוש קטן מדי, ולהפך. לכן הממוצע של שניהם הוא ניחוש טוב יותר.</li>
+<li>חוזרים על הצעד הקודם, והניחוש מתקרב מהר מאוד לשורש.</li>
+</ol>
+<pre class="text"><code>guess = (guess + x / guess) / 2</code></pre>
+<section id="חלק-א-ביד" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-ביד">חלק א: ביד</h3>
+<p><strong>בלי בינה מלאכותית.</strong> אפשר להשתמש במחשבון, אבל לא בפייתון.</p>
+<p>חשבו את השורש של 2. הניחוש הראשון הוא 1. העתיקו את הטבלה לקובץ התשובות והשלימו עוד שלוש שורות, עם חמש ספרות אחרי הנקודה.</p>
+<div dir="rtl">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>סיבוב</th>
+<th>הניחוש</th>
+<th>המספר חלקי הניחוש</th>
+<th>הממוצע: הניחוש הבא</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>1.5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>1.5</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>כמה ספרות אחרי הנקודה נכונות אחרי כל סיבוב? השוו לתוצאה של חזקה של חצי.</p>
+<p><strong>להגשה:</strong> בקובץ התשובות – הטבלה, והתשובה לשאלה שאחריה.</p>
+</section>
+<section id="חלק-ב-הפונקציה" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-הפונקציה">חלק ב: הפונקציה</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<p>בקובץ הבא:</p>
+<pre class="text"><code>ex38_sqrt.py</code></pre>
+<ol type="1">
+<li><p>השלימו את הפונקציה. היא חוזרת על הצעד של השיטה הבבלית 20 פעמים, בעזרת לולאה.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb269"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb269-1"><a href="#cb269-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> square_root(x):</span>
+<span id="cb269-2"><a href="#cb269-2" aria-hidden="true" tabindex="-1"></a>    guess <span class="op">=</span> x <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb269-3"><a href="#cb269-3" aria-hidden="true" tabindex="-1"></a>    <span class="co"># repeat 20 times: guess = the average of guess and x / guess</span></span>
+<span id="cb269-4"><a href="#cb269-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> guess</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>בדקו את הפונקציה: לכל אחד מהמספרים הבאים, הדפיסו את התוצאה של הפונקציה, ולידה את התוצאה של חזקה של חצי.</p>
+<pre class="text"><code>2, 25, 1, 0.25, 1000000</code></pre></li>
+<li><p>הוסיפו לפונקציה שורת הדפסה בתוך הלולאה, שמדפיסה את הניחוש בכל סיבוב. אחרי כמה סיבובים הניחוש של השורש של 25 מפסיק להשתנות?</p></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex38_sqrt.py</code>. בקובץ התשובות – התשובה לסעיף 3.</p>
+</section>
+<section id="חלק-ג-מקרי-קצה" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-מקרי-קצה">חלק ג: מקרי קצה</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>לפני שמריצים, נחשו מה יקרה בכל אחת מהקריאות הבאות. אחר כך הריצו.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb271"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb271-1"><a href="#cb271-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(square_root(<span class="dv">0</span>))</span>
+<span id="cb271-2"><a href="#cb271-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(square_root(<span class="op">-</span><span class="dv">4</span>))</span>
+<span id="cb271-3"><a href="#cb271-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(square_root(<span class="op">-</span><span class="dv">9</span>))</span>
+<span id="cb271-4"><a href="#cb271-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(square_root(<span class="dv">1000000000000</span>))</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li>למה הקריאה הראשונה נכשלה? באיזו שורה?</li>
+<li>מה לדעתכם הפונקציה צריכה לעשות כשנותנים לה מספר שלילי?</li>
+<li>מה הבעיה בתוצאה של הקריאה האחרונה? הסתכלו על ההדפסות מסעיף 3 בחלק ב: כמה סיבובים היו צריכים?</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הניחוש והתוצאה לכל קריאה, והתשובות לשלוש השאלות.</p>
+</section>
+<section id="חלק-ד-לעצור-בזמן" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ד-לעצור-בזמן">חלק ד: לעצור בזמן</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>במקום מספר קבוע של סיבובים, אפשר להמשיך כל עוד הניחוש בריבוע רחוק מהמספר:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb272"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb272-1"><a href="#cb272-1" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="bu">abs</span>(guess <span class="op">*</span> guess <span class="op">-</span> x) <span class="op">&gt;</span> <span class="fl">0.000000001</span> <span class="op">*</span> x:</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li><p>העתיקו את הפונקציה לקובץ הבא, ושנו אותה כך שתשתמש בתנאי הזה:</p>
+<pre class="text"><code>ex38_sqrt_stop.py</code></pre></li>
+<li><p>הוסיפו מונה של מספר הסיבובים, והדפיסו אותו לפני השורה של החזרת הערך.</p></li>
+<li><p>כמה סיבובים צריך לכל אחד מהמספרים הבאים? האם התוצאה של המספר הגדול נכונה עכשיו?</p>
+<pre class="text"><code>2, 25, 1000000, 1000000000000</code></pre></li>
+<li><p>למה בתנאי כופלים במספר עצמו, ולא כותבים רק מספר קטן קבוע?</p></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex38_sqrt_stop.py</code>. בקובץ התשובות – מספרי הסיבובים, והתשובה לסעיף 4.</p>
+</section>
+<section id="חלק-ה-פונקציות-שעובדות-ביחד" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ה-פונקציות-שעובדות-ביחד">חלק ה: פונקציות שעובדות ביחד</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>העכבה של נגד וסליל בטור היא השורש של סכום הריבועים של ההתנגדות ושל הריאקטנס:</p>
+<pre class="text"><code>Z = sqrt(R^2 + X^2)</code></pre>
+<p>בקובץ הבא, העתיקו את הפונקציה של החזקה מתרגיל 37 ואת הפונקציה של השורש מחלק ד:</p>
+<pre class="text"><code>ex38_impedance.py</code></pre>
+<ol type="1">
+<li><p>כתבו פונקציה בשם הבא, שמקבלת התנגדות וריאקטנס ומחזירה את העכבה. היא משתמשת בשתי הפונקציות האחרות:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb277"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb277-1"><a href="#cb277-1" aria-hidden="true" tabindex="-1"></a>impedance</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>כתבו באותו אופן פונקציה בשם הבא, שמקבלת שתי נקודות במישור ומחזירה את המרחק ביניהן:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb278"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb278-1"><a href="#cb278-1" aria-hidden="true" tabindex="-1"></a>distance</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>בדקו את הפונקציות. התוצאות הנכונות, בקירוב:</p>
+<pre class="text"><code>impedance(3, 4)          5
+impedance(100, 100)      141.42136
+distance(1, 1, 4, 5)     5</code></pre></li>
+<li><p>כנראה שהתוצאה של הבדיקה הראשונה לא יצאה בדיוק 5. למה? האם זו בעיה?</p></li>
+<li><p>כמה פעמים קוראת התוכנית שלכם לפונקציה של החזקה? וכמה פעמים כתבתם את הקוד שלה?</p></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex38_impedance.py</code>. בקובץ התשובות – התשובות לסעיפים 4 ו-5.</p>
+</section>
+<section id="חלק-ו-שיטה-אחרת" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ו-שיטה-אחרת">חלק ו: שיטה אחרת</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<ol type="1">
+<li>שאלו כלי בינה מלאכותית למה השיטה הבבלית מתקרבת לשורש כל כך מהר.</li>
+<li>בקשו ממנו פונקציה שמחשבת שורש בשיטה אחרת: חיפוש בינארי, שבו מחלקים טווח לשניים שוב ושוב.</li>
+<li><strong>בלי בינה מלאכותית:</strong> בדקו את הפונקציה שקיבלתם עם המספרים מחלק ד, והוסיפו לה מונה של סיבובים. איזו שיטה צריכה פחות סיבובים?</li>
+</ol>
+<p><strong>להגשה:</strong> הפונקציה, עם המונה ועם שורות הבדיקה, בקובץ <code>ex38_bisection.py</code>. בקובץ התשובות – ההסבר של הכלי במילים שלכם, ותשובה לסעיף 3.</p>
+</section>
+<section id="בדקו-את-עצמכם-8" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-8">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>המספר הוא 10, והניחוש הוא 5. מה הניחוש הבא בשיטה הבבלית?</p></li>
+<li><p>מה תחזיר הפונקציה הבאה? למה?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb280"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb280-1"><a href="#cb280-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> square_root(x):</span>
+<span id="cb280-2"><a href="#cb280-2" aria-hidden="true" tabindex="-1"></a>    guess <span class="op">=</span> x <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb280-3"><a href="#cb280-3" aria-hidden="true" tabindex="-1"></a>    i <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb280-4"><a href="#cb280-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> i <span class="op">&lt;</span> <span class="dv">20</span>:</span>
+<span id="cb280-5"><a href="#cb280-5" aria-hidden="true" tabindex="-1"></a>        guess <span class="op">=</span> (guess <span class="op">+</span> x <span class="op">/</span> guess) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb280-6"><a href="#cb280-6" aria-hidden="true" tabindex="-1"></a>        i <span class="op">=</span> i <span class="op">+</span> <span class="dv">1</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>למה הקריאה עם אפס נכשלת, והקריאה עם מספר קטן מאוד, כמו אחד חלקי מיליון, לא נכשלת?</p></li>
+</ol>
+</section>
+</section>
+</section>
 <section id="נספח-התקנת-סביבת-העבודה" class="level1">
 <h1>נספח: התקנת סביבת העבודה</h1>
 <p>הדרכים להתקנה, לתרגיל 1. מספיקה אחת מהן.</p>
@@ -3880,10 +4163,10 @@ Add to PATH</code></pre></li>
 <li><p>פתחו חלון חדש של הטרמינל של חלונות. מקישים על מקש חלונות, מקלידים את המילה הבאה ולוחצים על אנטר:</p>
 <pre class="text"><code>powershell</code></pre></li>
 <li><p>הקלידו את הפקודה הבאה, שמתקינה את הגרסה האחרונה של פייתון:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb258"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb258-1"><a href="#cb258-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb286"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb286-1"><a href="#cb286-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אם נשאלתם שאלות בזמן ההתקנה, למשל האם להוסיף תיקייה למשתנה הסביבה, ענו כן.</p></li>
 <li><p>סגרו את חלון הטרמינל, פתחו חלון חדש, והקלידו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb259"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb259-1"><a href="#cb259-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb287"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb287-1"><a href="#cb287-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמורה להופיע שורה כמו זו:</p>
 <pre class="text"><code>Python 3.15.0</code></pre></li>
 </ol>
@@ -3940,9 +4223,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ה-בדיקה-סופית" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ה-בדיקה-סופית">חלק ה: בדיקה סופית</h3>
 <p>בטרמינל שבתוך העורך, הריצו את שלוש הפקודות הבאות, אחת אחרי השנייה:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb271"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb271-1"><a href="#cb271-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb271-2"><a href="#cb271-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb271-3"><a href="#cb271-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb299"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb299-1"><a href="#cb299-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb299-2"><a href="#cb299-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb299-3"><a href="#cb299-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה, ולא הודעת שגיאה.</p>
 <section id="רשימת-בדיקה" class="level4">
 <h4 class="anchored" data-anchor-id="רשימת-בדיקה">רשימת בדיקה</h4>
@@ -3959,7 +4242,7 @@ Add to PATH</code></pre></li>
 <section id="הערה-חשובה" class="level3">
 <h3 class="anchored" data-anchor-id="הערה-חשובה">הערה חשובה</h3>
 <p>אם שם המשתמש שלכם בחלונות כתוב בעברית או מכיל רווחים, ספרו למרצה. זה עלול לגרום לבעיות בהמשך, ועדיף לטפל בזה עכשיו. כדי לבדוק, הריצו בטרמינל:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb272"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb272-1"><a href="#cb272-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb300"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb300-1"><a href="#cb300-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="דרך-ב-התקנה-בפקודה-אחת-מתוך-עורך-הקוד" class="level2">
@@ -3988,11 +4271,11 @@ Add to PATH</code></pre></li>
 <p>אם מופיע שם אחר, למשל באש, לחצו על החץ הקטן שליד סימן הפלוס בחלון הטרמינל, ובחרו:</p>
 <pre class="text"><code>PowerShell</code></pre></li>
 <li><p>בדקו שכלי ההתקנה קיים:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb275"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb275-1"><a href="#cb275-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb303"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb303-1"><a href="#cb303-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמור להופיע מספר גרסה. אם מופיעה הודעה שהפקודה לא מוכרת, התקינו מהחנות של מיקרוסופט את האפליקציה הבאה, ונסו שוב:</p>
 <pre class="text"><code>App Installer</code></pre></li>
 <li><p>העתיקו את הפקודה הבאה לטרמינל, ולחצו על אנטר:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb277"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb277-1"><a href="#cb277-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb305"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb305-1"><a href="#cb305-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><p>ההתקנה לוקחת כמה דקות. בזמן ההתקנה של גיט, חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p></li>
 <li><p>בסוף, הפקודה מדפיסה את הגרסאות של כל הכלים. אם מופיעה שורה עם המילה הבאה, קראו מה כתוב בה:</p>
@@ -4018,9 +4301,9 @@ Add to PATH</code></pre></li>
 <ol type="1">
 <li><p>בעורך, פתחו טרמינל חדש. הפעם, בצד ימין של חלון הטרמינל אמור להופיע השם "באש".</p></li>
 <li><p>הריצו את שלוש הפקודות הבאות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb280"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb280-1"><a href="#cb280-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb280-2"><a href="#cb280-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb280-3"><a href="#cb280-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb308"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb308-1"><a href="#cb308-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb308-2"><a href="#cb308-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb308-3"><a href="#cb308-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה. גרסת פייתון צריכה להיות 3.12 או חדשה יותר.</p></li>
 <li><p>ודאו גם שכל הבדיקות מרשימת הבדיקה שבסוף דרך א עוברות.</p></li>
 </ol>
@@ -4031,23 +4314,23 @@ Add to PATH</code></pre></li>
 <p>זו אותה התקנה, בלי הסקריפט. השתמשו בה רק אם הסקריפט לא עבד, או אם אתם רוצים לראות כל שלב בנפרד. הריצו כל פקודה בנפרד בטרמינל של העורך, וחכו שתסתיים לפני הפקודה הבאה. אם כלי ההתקנה שואל אם אתם מסכימים לתנאי השימוש, הקלידו את האות Y ולחצו על אנטר.</p>
 <ol type="1">
 <li><p>פייתון. הפקודה מתקינה את פייתון רק עבור המשתמש שלכם, ומוסיפה אותו לנתיב החיפוש של הפקודות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb281"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb281-1"><a href="#cb281-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb309"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb309-1"><a href="#cb309-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>גיט לחלונות, עם ההגדרות של הקורס. חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb282"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb282-1"><a href="#cb282-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb310"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb310-1"><a href="#cb310-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>התוסף של פייתון לעורך:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb283"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb283-1"><a href="#cb283-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb311"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb311-1"><a href="#cb311-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>סגרו את העורך לגמרי ופתחו אותו מחדש.</p></li>
 <li><p>הגדירו את "גיט באש" כטרמינל ברירת המחדל בעורך, כמו בסעיף 3 של חלק ד בדרך א.</p></li>
 </ol>
 <p>אם גם עורך הקוד עצמו לא הותקן, אפשר להתקין אותו באותה דרך, מחלון של הטרמינל של חלונות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb284"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb284-1"><a href="#cb284-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb312"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb312-1"><a href="#cb312-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="אם-משהו-לא-עובד-1" class="level3">
 <h3 class="anchored" data-anchor-id="אם-משהו-לא-עובד-1">אם משהו לא עובד</h3>
 <section id="פייתון-מדפיס-גרסה-ישנה" class="level4">
 <h4 class="anchored" data-anchor-id="פייתון-מדפיס-גרסה-ישנה">פייתון מדפיס גרסה ישנה</h4>
 <p>כנראה שמותקנת אצלכם גרסה ישנה של פייתון, וחלונות מוצא אותה לפני הגרסה החדשה. הפקודה הבאה, בטרמינל של חלונות, מציגה את כל הגרסאות שחלונות מוצא, לפי הסדר שבו הוא מחפש:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb285"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb285-1"><a href="#cb285-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb313"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb313-1"><a href="#cb313-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אפשר להסיר את הגרסה הישנה בהגדרות של חלונות, בדף של האפליקציות המותקנות. אם אתם לא בטוחים מה להסיר, היעזרו במרצה.</p>
 </section>
 <section id="מופיעה-הודעה-שמציעה-להתקין-פייתון-מהחנות" class="level4">
@@ -4086,9 +4369,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ג-בדיקה-1" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ג-בדיקה-1">חלק ג: בדיקה</h3>
 <p>בטרמינל שבתחתית העורך, הריצו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb291"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb291-1"><a href="#cb291-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb291-2"><a href="#cb291-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb291-3"><a href="#cb291-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb319"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb319-1"><a href="#cb319-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb319-2"><a href="#cb319-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb319-3"><a href="#cb319-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>שתי הפקודות הראשונות צריכות להדפיס מספר גרסה. הפקודה האחרונה מדפיסה את התיקייה שבה אתם עובדים.</p>
 </section>
 <section id="חלק-ד-מה-שונה-מהתרגילים" class="level3">
