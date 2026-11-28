@@ -161,6 +161,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#תרגיל-44-בונוס-ים-המלח" id="toc-תרגיל-44-בונוס-ים-המלח" class="nav-link" data-scroll-target="#תרגיל-44-בונוס-ים-המלח">תרגיל 44 – בונוס: ים המלח</a></li>
   <li><a href="#תרגיל-45-מודול-משלכם" id="toc-תרגיל-45-מודול-משלכם" class="nav-link" data-scroll-target="#תרגיל-45-מודול-משלכם">תרגיל 45 – מודול משלכם</a></li>
   </ul></li>
+  <li><a href="#מילונים" id="toc-מילונים" class="nav-link" data-scroll-target="#מילונים">מילונים</a>
+  <ul class="collapse">
+  <li><a href="#תרגיל-46-מילון-ראשון-קוד-הצבעים-של-נגדים" id="toc-תרגיל-46-מילון-ראשון-קוד-הצבעים-של-נגדים" class="nav-link" data-scroll-target="#תרגיל-46-מילון-ראשון-קוד-הצבעים-של-נגדים">תרגיל 46 – מילון ראשון: קוד הצבעים של נגדים</a></li>
+  <li><a href="#תרגיל-47-לספור-ולקבץ" id="toc-תרגיל-47-לספור-ולקבץ" class="nav-link" data-scroll-target="#תרגיל-47-לספור-ולקבץ">תרגיל 47 – לספור ולקבץ</a></li>
+  </ul></li>
+  <li><a href="#כשמשהו-משתבש-חריגות" id="toc-כשמשהו-משתבש-חריגות" class="nav-link" data-scroll-target="#כשמשהו-משתבש-חריגות">כשמשהו משתבש: חריגות</a>
+  <ul class="collapse">
+  <li><a href="#תרגיל-48-לתפוס-חריגות" id="toc-תרגיל-48-לתפוס-חריגות" class="nav-link" data-scroll-target="#תרגיל-48-לתפוס-חריגות">תרגיל 48 – לתפוס חריגות</a></li>
+  </ul></li>
+  <li><a href="#מחלקות-צורות-שמציירות-את-עצמן" id="toc-מחלקות-צורות-שמציירות-את-עצמן" class="nav-link" data-scroll-target="#מחלקות-צורות-שמציירות-את-עצמן">מחלקות: צורות שמציירות את עצמן</a>
+  <ul class="collapse">
+  <li><a href="#תרגיל-49-מחלקה-ראשונה" id="toc-תרגיל-49-מחלקה-ראשונה" class="nav-link" data-scroll-target="#תרגיל-49-מחלקה-ראשונה">תרגיל 49 – מחלקה ראשונה</a></li>
+  <li><a href="#תרגיל-50-לצייר-בקובץ" id="toc-תרגיל-50-לצייר-בקובץ" class="nav-link" data-scroll-target="#תרגיל-50-לצייר-בקובץ">תרגיל 50 – לצייר בקובץ</a></li>
+  <li><a href="#תרגיל-51-ירושה-ולולאה-בתוך-לולאה" id="toc-תרגיל-51-ירושה-ולולאה-בתוך-לולאה" class="nav-link" data-scroll-target="#תרגיל-51-ירושה-ולולאה-בתוך-לולאה">תרגיל 51 – ירושה, ולולאה בתוך לולאה</a></li>
+  <li><a href="#תרגיל-52-גרף-של-מפלס-הכנרת" id="toc-תרגיל-52-גרף-של-מפלס-הכנרת" class="nav-link" data-scroll-target="#תרגיל-52-גרף-של-מפלס-הכנרת">תרגיל 52 – גרף של מפלס הכנרת</a></li>
+  </ul></li>
   <li><a href="#נספח-התקנת-סביבת-העבודה" id="toc-נספח-התקנת-סביבת-העבודה" class="nav-link" data-scroll-target="#נספח-התקנת-סביבת-העבודה">נספח: התקנת סביבת העבודה</a>
   <ul class="collapse">
   <li><a href="#דרך-א-התקנה-מהאתרים-של-הכלים" id="toc-דרך-א-התקנה-מהאתרים-של-הכלים" class="nav-link" data-scroll-target="#דרך-א-התקנה-מהאתרים-של-הכלים">דרך א – התקנה מהאתרים של הכלים</a></li>
@@ -4637,6 +4653,489 @@ distance(1, 1, 4, 5)     5</code></pre></li>
 </section>
 </section>
 </section>
+<section id="מילונים" class="level1">
+<h1>מילונים</h1>
+<p>ברשימה, כל ערך נמצא במקום שיש לו מספר: אפס, אחת, שתיים. במילון, כל ערך נמצא תחת <strong>מפתח</strong> שאנחנו בוחרים, למשל מילה. כמו במילון של שפה: מחפשים מילה, ומוצאים את הפירוש שלה.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb339"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb339-1"><a href="#cb339-1" aria-hidden="true" tabindex="-1"></a>colors <span class="op">=</span> {<span class="st">"black"</span>: <span class="dv">0</span>, <span class="st">"brown"</span>: <span class="dv">1</span>, <span class="st">"red"</span>: <span class="dv">2</span>}</span>
+<span id="cb339-2"><a href="#cb339-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(colors[<span class="st">"red"</span>])</span>
+<span id="cb339-3"><a href="#cb339-3" aria-hidden="true" tabindex="-1"></a>colors[<span class="st">"orange"</span>] <span class="op">=</span> <span class="dv">3</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="תרגיל-46-מילון-ראשון-קוד-הצבעים-של-נגדים" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-46-מילון-ראשון-קוד-הצבעים-של-נגדים">תרגיל 46 – מילון ראשון: קוד הצבעים של נגדים</h2>
+<section id="חלק-א-מה-יודפס-3" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-מה-יודפס-3">חלק א: מה יודפס?</h3>
+<p><strong>בלי בינה מלאכותית.</strong> נחשו מה כל שורה תדפיס, ובדקו במצב האינטראקטיבי:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb340"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb340-1"><a href="#cb340-1" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> {<span class="st">"a"</span>: <span class="dv">1</span>, <span class="st">"b"</span>: <span class="dv">2</span>}</span>
+<span id="cb340-2"><a href="#cb340-2" aria-hidden="true" tabindex="-1"></a>d[<span class="st">"c"</span>] <span class="op">=</span> <span class="dv">3</span></span>
+<span id="cb340-3"><a href="#cb340-3" aria-hidden="true" tabindex="-1"></a>d[<span class="st">"a"</span>] <span class="op">=</span> <span class="dv">10</span></span>
+<span id="cb340-4"><a href="#cb340-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(d)</span>
+<span id="cb340-5"><a href="#cb340-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(d))</span>
+<span id="cb340-6"><a href="#cb340-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"b"</span> <span class="kw">in</span> d)</span>
+<span id="cb340-7"><a href="#cb340-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="dv">1</span> <span class="kw">in</span> d)</span>
+<span id="cb340-8"><a href="#cb340-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(d.get(<span class="st">"z"</span>))</span>
+<span id="cb340-9"><a href="#cb340-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(d.get(<span class="st">"z"</span>, <span class="dv">0</span>))</span>
+<span id="cb340-10"><a href="#cb340-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(d[<span class="st">"z"</span>])</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li><p>מה קורה כשנותנים ערך למפתח שכבר קיים במילון? ומה קורה כשהמפתח לא קיים?</p></li>
+<li><p>האם הבדיקה עם המילה הבאה בודקת את המפתחות של המילון, או את הערכים שלו?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb341"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb341-1"><a href="#cb341-1" aria-hidden="true" tabindex="-1"></a><span class="kw">in</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>מה ההבדל בין שתי הדרכים לקבל ערך: בסוגריים מרובעים, או בעזרת המתודה שאחרי הנקודה?</p></li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הניחושים, התוצאות והתשובות לשלוש השאלות.</p>
+</section>
+<section id="חלק-ב-ערך-של-נגד" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-ערך-של-נגד">חלק ב: ערך של נגד</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<p>בקובץ הבא:</p>
+<pre class="text"><code>ex46_colors.py</code></pre>
+<ol type="1">
+<li><p>בנו מילון של כל עשרת הצבעים של קוד הנגדים, מהצבע השחור, שהוא אפס, ועד הלבן, שהוא תשע. את השמות כתבו באנגלית, באותיות קטנות.</p></li>
+<li><p>התוכנית מבקשת מהמשתמש את שמות הצבעים של שלושת הפסים, ומדפיסה את ערך הנגד.</p>
+<pre class="text"><code>First band: yellow
+Second band: violet
+Multiplier band: red
+Value: 4700 Ohm</code></pre></li>
+<li><p>אם אחד הצבעים לא נמצא במילון, התוכנית מדפיסה הודעה מתאימה, ולא נכשלת.</p></li>
+<li><p>השוו לתוכנית הראשונה בתרגיל 18, שבה המשתמש הקליד מספרים במקום צבעים. איזו תוכנית נוחה יותר למשתמש? איזו נוחה יותר למתכנת?</p></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex46_colors.py</code> שכתבתם. בקובץ התשובות – התשובה לסעיף 4.</p>
+</section>
+<section id="חלק-ג-לעבור-על-מילון" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-לעבור-על-מילון">חלק ג: לעבור על מילון</h3>
+<p>לולאה על מילון עוברת על המפתחות שלו. כדי לקבל בכל סיבוב גם את המפתח וגם את הערך, משתמשים במתודה הבאה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb344"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb344-1"><a href="#cb344-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> color, digit <span class="kw">in</span> colors.items():</span>
+<span id="cb344-2"><a href="#cb344-2" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(digit, color)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li>הוסיפו לתוכנית טבלה של כל הצבעים והספרות שלהם, לפני השאלות למשתמש.</li>
+<li>בנו מילון הפוך: המפתח הוא הספרה, והערך הוא שם הצבע. השתמשו בלולאה על המילון הראשון.</li>
+<li>בעזרת המילון ההפוך, הדפיסו את הצבעים של נגד שהמשתמש מקליד את הערך שלו, למשל 220. אפשר להניח שהערך הוא מספר שלם, בין 10 למאה מיליון.</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ <code>ex46_colors.py</code> – הטבלה. בקובץ <code>ex46_reverse.py</code> – המילון ההפוך והתוכנית מסעיף 3.</p>
+</section>
+<section id="חלק-ד-מילון-או-רשימה" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ד-מילון-או-רשימה">חלק ד: מילון או רשימה?</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<ol type="1">
+<li>שאלו כלי בינה מלאכותית מתי עדיף להשתמש ברשימה, ומתי במילון. בקשו דוגמה לכל מקרה.</li>
+<li><strong>בלי בינה מלאכותית:</strong> בתרגילים 40 עד 45 שמרנו את המדידות ברשימה של טאפלים. האם היה עדיף לשמור אותן במילון? מה היה המפתח?</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הדוגמאות של הכלי, והתשובה שלכם לסעיף 2.</p>
+</section>
+<section id="בדקו-את-עצמכם-15" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-15">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>מה יודפס?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb345"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb345-1"><a href="#cb345-1" aria-hidden="true" tabindex="-1"></a>prices <span class="op">=</span> {<span class="st">"apple"</span>: <span class="dv">5</span>, <span class="st">"banana"</span>: <span class="dv">3</span>}</span>
+<span id="cb345-2"><a href="#cb345-2" aria-hidden="true" tabindex="-1"></a>prices[<span class="st">"apple"</span>] <span class="op">=</span> prices[<span class="st">"apple"</span>] <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb345-3"><a href="#cb345-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(prices)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>למה השורה הבאה נכשלת, ואיך אפשר לקבל ממנה אפס במקום שגיאה?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb346"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb346-1"><a href="#cb346-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(prices[<span class="st">"cherry"</span>])</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>האם במילון יכולים להיות שני מפתחות זהים? ושני ערכים זהים?</p></li>
+</ol>
+</section>
+</section>
+<section id="תרגיל-47-לספור-ולקבץ" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-47-לספור-ולקבץ">תרגיל 47 – לספור ולקבץ</h2>
+<p>בתרגיל הזה נחזור לנתוני הכנרת. השתמשו במודול מתרגיל 45.</p>
+<pre class="text"><code>ex47_count.py</code></pre>
+<section id="חלק-א-לספור" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-לספור">חלק א: לספור</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<p>כך סופרים בעזרת מילון. המפתח הוא הדבר שסופרים, והערך הוא כמה פעמים הוא הופיע:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb348"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb348-1"><a href="#cb348-1" aria-hidden="true" tabindex="-1"></a>counts <span class="op">=</span> {}</span>
+<span id="cb348-2"><a href="#cb348-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> m <span class="kw">in</span> measurements:</span>
+<span id="cb348-3"><a href="#cb348-3" aria-hidden="true" tabindex="-1"></a>    year <span class="op">=</span> m[<span class="dv">0</span>]</span>
+<span id="cb348-4"><a href="#cb348-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> year <span class="kw">in</span> counts:</span>
+<span id="cb348-5"><a href="#cb348-5" aria-hidden="true" tabindex="-1"></a>        counts[year] <span class="op">=</span> counts[year] <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb348-6"><a href="#cb348-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb348-7"><a href="#cb348-7" aria-hidden="true" tabindex="-1"></a>        counts[year] <span class="op">=</span> <span class="dv">1</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li><p>הוסיפו את הקוד לתוכנית, והדפיסו כמה מדידות היו בכל אחת מהשנים הבאות. בדיקה: ב-1970 היו 50 מדידות, וב-2025 היו 341.</p>
+<pre class="text"><code>1970, 1990, 2010, 2025</code></pre></li>
+<li><p>באיזו שנה היו הכי הרבה מדידות? כמה? למה דווקא המספר הזה?</p></li>
+<li><p>אפשר לספור בשורה אחת בתוך הלולאה, בלי תנאי, בעזרת המתודה מחלק א של תרגיל 46. כתבו את הלולאה כך.</p></li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ <code>ex47_count.py</code> – הקוד. בקובץ התשובות – התשובה לסעיף 2.</p>
+</section>
+<section id="חלק-ב-לפי-עשורים" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-לפי-עשורים">חלק ב: לפי עשורים</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li>ספרו כמה מדידות היו בכל עשור. את העשור של שנה מקבלים בעזרת חילוק שלם וכפל, למשל מ-1987 מקבלים 1980.</li>
+<li>הדפיסו את העשורים לפי הסדר, בעזרת מיון של המפתחות.</li>
+<li>בעשור של שנות האלפיים יש הרבה יותר מדידות מאשר בעשור של שנות השבעים. למה?</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ <code>ex47_count.py</code> – הקוד. בקובץ התשובות – התשובה לסעיף 3.</p>
+</section>
+<section id="חלק-ג-מילון-של-רשימות" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-מילון-של-רשימות">חלק ג: מילון של רשימות</h3>
+<p>הערך במילון יכול להיות כל דבר, גם רשימה.</p>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li>בנו מילון שבו המפתח הוא שנה, והערך הוא רשימת המדידות של אותה שנה. עברו על המדידות <strong>פעם אחת בלבד</strong>. רמז: לפני שמוסיפים מדידה לרשימה של שנה, בודקים אם כבר יש לשנה הזו רשימה.</li>
+<li>בעזרת המילון, הדפיסו את המפלס הממוצע ואת המפלס הכי נמוך של 1969, של 2001 ושל 2025. בדיקה: הממוצע של 2001 הוא בערך מינוס 213.87.</li>
+<li>מצאו בעזרת המילון את השנה עם העלייה הכי גדולה, כמו בתרגיל 43. האם קיבלתם את אותה תשובה?</li>
+<li>איזו דרך מהירה יותר: הדרך של תרגיל 43, או הדרך עם המילון? למה?</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ <code>ex47_count.py</code> – הקוד. בקובץ התשובות – התשובות לסעיפים 3 ו-4.</p>
+</section>
+<section id="בדקו-את-עצמכם-16" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-16">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>מה יודפס?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb350"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb350-1"><a href="#cb350-1" aria-hidden="true" tabindex="-1"></a>counts <span class="op">=</span> {}</span>
+<span id="cb350-2"><a href="#cb350-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> letter <span class="kw">in</span> [<span class="st">"a"</span>, <span class="st">"b"</span>, <span class="st">"a"</span>, <span class="st">"c"</span>, <span class="st">"a"</span>]:</span>
+<span id="cb350-3"><a href="#cb350-3" aria-hidden="true" tabindex="-1"></a>    counts[letter] <span class="op">=</span> counts.get(letter, <span class="dv">0</span>) <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb350-4"><a href="#cb350-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(counts)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>מה העשור של השנה 2019, לפי החישוב מחלק ב?</p></li>
+<li><p>במילון של רשימות, מה יקרה אם נוסיף מדידה לרשימה של שנה שעוד אין לה רשימה, בלי הבדיקה מהרמז?</p></li>
+</ol>
+</section>
+</section>
+</section>
+<section id="כשמשהו-משתבש-חריגות" class="level1">
+<h1>כשמשהו משתבש: חריגות</h1>
+<p>כשמשהו משתבש בזמן הריצה, למשל המרה של מילה למספר, פייתון יוצר <strong>חריגה</strong>. אם לא מטפלים בה, התוכנית נעצרת עם הודעת שגיאה. אפשר לתפוס חריגה ולטפל בה, בעזרת המילים הבאות:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb351"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb351-1"><a href="#cb351-1" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb351-2"><a href="#cb351-2" aria-hidden="true" tabindex="-1"></a>    number <span class="op">=</span> <span class="bu">int</span>(<span class="bu">input</span>(<span class="st">"Number: "</span>))</span>
+<span id="cb351-3"><a href="#cb351-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(number <span class="op">*</span> <span class="dv">2</span>)</span>
+<span id="cb351-4"><a href="#cb351-4" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> <span class="pp">ValueError</span>:</span>
+<span id="cb351-5"><a href="#cb351-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"That was not a whole number"</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>אם אחת השורות בחלק הראשון נכשלת, פייתון מדלג מיד לחלק השני. שם הסוג של החריגה הוא השם שמופיע בשורה האחרונה של הודעת השגיאה.</p>
+<section id="תרגיל-48-לתפוס-חריגות" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-48-לתפוס-חריגות">תרגיל 48 – לתפוס חריגות</h2>
+<section id="חלק-א-מה-יודפס-4" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-מה-יודפס-4">חלק א: מה יודפס?</h3>
+<p><strong>בלי בינה מלאכותית.</strong> נחשו מה יודפס, אם המשתמש מקליד כל אחד מהקלטים הבאים: 5, המילה five, ואפס. אחר כך העתיקו את התוכנית והריצו.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb352"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb352-1"><a href="#cb352-1" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb352-2"><a href="#cb352-2" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">int</span>(<span class="bu">input</span>(<span class="st">"Number: "</span>))</span>
+<span id="cb352-3"><a href="#cb352-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Got"</span>, n)</span>
+<span id="cb352-4"><a href="#cb352-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="dv">10</span> <span class="op">/</span> n)</span>
+<span id="cb352-5"><a href="#cb352-5" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> <span class="pp">ValueError</span>:</span>
+<span id="cb352-6"><a href="#cb352-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Not a number"</span>)</span>
+<span id="cb352-7"><a href="#cb352-7" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> <span class="pp">ZeroDivisionError</span>:</span>
+<span id="cb352-8"><a href="#cb352-8" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Cannot divide by zero"</span>)</span>
+<span id="cb352-9"><a href="#cb352-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Done"</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li>בקלט של המילה, האם הודפסה השורה שמתחילה במילה Got? למה?</li>
+<li>מה היה קורה בקלט של אפס, אם לא היה בתוכנית החלק השני של התפיסה?</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הניחושים, התוצאות והתשובות.</p>
+</section>
+<section id="חלק-ב-לשאול-שוב-ושוב" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-לשאול-שוב-ושוב">חלק ב: לשאול שוב ושוב</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<p>המילה הבאה יוצאת מיד מהלולאה שהיא נמצאת בה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb353"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb353-1"><a href="#cb353-1" aria-hidden="true" tabindex="-1"></a><span class="cf">break</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>לולאה שהתנאי שלה תמיד נכון רצה בלי סוף, עד שמגיעים למילה הזו או לפקודת החזרה מפונקציה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb354"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb354-1"><a href="#cb354-1" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="va">True</span>:</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ol type="1">
+<li><p>בקובץ הבא, כתבו פונקציה בשם הבא, שמקבלת טקסט של שאלה, שואלת את המשתמש, ומחזירה מספר שלם. אם המשתמש הקליד משהו שאינו מספר שלם, היא מדפיסה הודעה ושואלת שוב.</p>
+<pre class="text"><code>ex48_errors.py</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb356"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb356-1"><a href="#cb356-1" aria-hidden="true" tabindex="-1"></a>read_int</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>כתבו מחדש את התוכנית של חלוקת החשבון מתרגיל 16, כך שתשתמש בפונקציה. אם מספר האנשים הוא אפס, התוכנית מדפיסה הודעה מתאימה במקום להיכשל.</p>
+<pre class="text"><code>Number of people: three
+Not a whole number, try again
+Number of people: 0
+Number of people must not be zero</code></pre></li>
+<li><p>האם עדיף לטפל באפס בעזרת תנאי, או בעזרת תפיסה של חריגה? נמקו.</p></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex48_errors.py</code> שכתבתם. בקובץ התשובות – התשובה לסעיף 3.</p>
+</section>
+<section id="חלק-ג-שורות-פגומות-בקובץ" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-שורות-פגומות-בקובץ">חלק ג: שורות פגומות בקובץ</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>בקבצים אמיתיים יש לפעמים שורות פגומות.</p>
+<ol type="1">
+<li><p>העתיקו את קובץ הכנרת לקובץ בשם הבא, והוסיפו לו בעורך, אחרי שורת הכותרות, כמה שורות פגומות: שורה בלי פסיק, שורה עם מילה במקום מפלס, שורה עם תאריך לא תקין, ושורה ריקה.</p>
+<pre class="text"><code>kinneret_broken.csv</code></pre></li>
+<li><p>מה קורה כשהפונקציה שלכם מתרגיל 40 קוראת את הקובץ הזה? מה סוג החריגה בכל אחת מהשורות?</p></li>
+<li><p>כתבו גרסה של הפונקציה שקוראת את המדידות, שמדלגת על שורות פגומות, סופרת אותן, ומדפיסה כמה שורות היו פגומות.</p></li>
+<li><p>הוסיפו לה טיפול גם במקרה שהקובץ עצמו לא קיים. סוג החריגה מופיע בהודעת השגיאה, אם מנסים לפתוח קובץ שלא קיים.</p></li>
+<li><p>בדיקה: עם ארבע שורות פגומות, הפונקציה צריכה להדפיס שהיו ארבע שורות פגומות, ולהחזיר את אותו מספר מדידות כמו מהקובץ המקורי.</p></li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ <code>ex48_errors.py</code> – הפונקציה, והקובץ <code>kinneret_broken.csv</code> שיצרתם. בקובץ התשובות – התשובה לסעיף 2.</p>
+</section>
+<section id="חלק-ד-לתפוס-יותר-מדי" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ד-לתפוס-יותר-מדי">חלק ד: לתפוס יותר מדי</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<p>אפשר לכתוב את המילה של התפיסה בלי שם של חריגה, ואז היא תופסת כל חריגה.</p>
+<ol type="1">
+<li>שאלו כלי בינה מלאכותית למה זה נחשב להרגל רע.</li>
+<li><strong>בלי בינה מלאכותית:</strong> כתבו דוגמה קצרה, שבה תפיסה של כל חריגה מסתירה טעות בקוד. למשל, טעות הקלדה בשם של משתנה.</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – ההסבר במילים שלכם, והדוגמה שכתבתם.</p>
+</section>
+<section id="בדקו-את-עצמכם-17" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-17">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>מה יודפס?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb359"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb359-1"><a href="#cb359-1" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb359-2"><a href="#cb359-2" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"a"</span>)</span>
+<span id="cb359-3"><a href="#cb359-3" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> <span class="bu">int</span>(<span class="st">"b"</span>)</span>
+<span id="cb359-4"><a href="#cb359-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"c"</span>)</span>
+<span id="cb359-5"><a href="#cb359-5" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> <span class="pp">ValueError</span>:</span>
+<span id="cb359-6"><a href="#cb359-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"d"</span>)</span>
+<span id="cb359-7"><a href="#cb359-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"e"</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>מה סוג החריגה בכל אחת מהשורות הבאות?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb360"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb360-1"><a href="#cb360-1" aria-hidden="true" tabindex="-1"></a><span class="bu">int</span>(<span class="st">"3.5"</span>)</span>
+<span id="cb360-2"><a href="#cb360-2" aria-hidden="true" tabindex="-1"></a><span class="dv">10</span> <span class="op">/</span> <span class="dv">0</span></span>
+<span id="cb360-3"><a href="#cb360-3" aria-hidden="true" tabindex="-1"></a>[<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>][<span class="dv">5</span>]</span>
+<span id="cb360-4"><a href="#cb360-4" aria-hidden="true" tabindex="-1"></a>{<span class="st">"a"</span>: <span class="dv">1</span>}[<span class="st">"b"</span>]</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>מה עושה המילה של היציאה מהלולאה, כשהיא נמצאת בתוך לולאה שנמצאת בתוך לולאה אחרת?</p></li>
+</ol>
+</section>
+</section>
+</section>
+<section id="מחלקות-צורות-שמציירות-את-עצמן" class="level1">
+<h1>מחלקות: צורות שמציירות את עצמן</h1>
+<p><strong>מחלקה</strong> היא תבנית ליצירת <strong>אובייקטים</strong>. האובייקט שומר נתונים, ויודע לעשות פעולות עם הנתונים שלו. למשל, מחלקה של מלבן: כל מלבן שומר רוחב וגובה, ויודע לחשב את השטח שלו.</p>
+<p>בתרגילים הבאים תכתבו מחלקות של צורות, ובסוף הן יציירו את עצמן לקובץ תמונה.</p>
+<section id="תרגיל-49-מחלקה-ראשונה" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-49-מחלקה-ראשונה">תרגיל 49 – מחלקה ראשונה</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb361"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb361-1"><a href="#cb361-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Rectangle:</span>
+<span id="cb361-2"><a href="#cb361-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, width, height):</span>
+<span id="cb361-3"><a href="#cb361-3" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.width <span class="op">=</span> width</span>
+<span id="cb361-4"><a href="#cb361-4" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.height <span class="op">=</span> height</span>
+<span id="cb361-5"><a href="#cb361-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb361-6"><a href="#cb361-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> area(<span class="va">self</span>):</span>
+<span id="cb361-7"><a href="#cb361-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="va">self</span>.width <span class="op">*</span> <span class="va">self</span>.height</span>
+<span id="cb361-8"><a href="#cb361-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb361-9"><a href="#cb361-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb361-10"><a href="#cb361-10" aria-hidden="true" tabindex="-1"></a>r <span class="op">=</span> Rectangle(<span class="dv">3</span>, <span class="dv">4</span>)</span>
+<span id="cb361-11"><a href="#cb361-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(r.width)</span>
+<span id="cb361-12"><a href="#cb361-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(r.area())</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li><p>הפונקציה הראשונה במחלקה, עם שני קווים תחתונים מכל צד של השם שלה, נקראת כשיוצרים אובייקט חדש. היא שומרת בו את הנתונים.</p></li>
+<li><p>הפרמטר הראשון של כל פונקציה במחלקה הוא האובייקט עצמו. נהוג לקרוא לו בשם הבא:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb362"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb362-1"><a href="#cb362-1" aria-hidden="true" tabindex="-1"></a><span class="va">self</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>הנתונים שהאובייקט שומר נקראים <strong>תכונות</strong>, והפונקציות שלו נקראות <strong>מתודות</strong>, כמו המתודות של מחרוזות ושל רשימות.</p></li>
+<li><p>את המתודות קוראים אחרי שם האובייקט ונקודה. את הפרמטר הראשון לא נותנים: פייתון נותן אותו בעצמו.</p></li>
+</ul>
+<section id="חלק-א-מה-יודפס-5" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-מה-יודפס-5">חלק א: מה יודפס?</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><p>העתיקו את המחלקה לקובץ הבא:</p>
+<pre class="text"><code>shapes.py</code></pre></li>
+<li><p>בסוף הקובץ, בתוך התנאי מתרגיל 45, כתבו את השורות הבאות. נחשו מה יודפס, ובדקו.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb364"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb364-1"><a href="#cb364-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="va">__name__</span> <span class="op">==</span> <span class="st">"__main__"</span>:</span>
+<span id="cb364-2"><a href="#cb364-2" aria-hidden="true" tabindex="-1"></a>    r <span class="op">=</span> Rectangle(<span class="dv">3</span>, <span class="dv">4</span>)</span>
+<span id="cb364-3"><a href="#cb364-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(r.width, r.height, r.area())</span>
+<span id="cb364-4"><a href="#cb364-4" aria-hidden="true" tabindex="-1"></a>    r.width <span class="op">=</span> <span class="dv">10</span></span>
+<span id="cb364-5"><a href="#cb364-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(r.area())</span>
+<span id="cb364-6"><a href="#cb364-6" aria-hidden="true" tabindex="-1"></a>    a <span class="op">=</span> Rectangle(<span class="dv">1</span>, <span class="dv">2</span>)</span>
+<span id="cb364-7"><a href="#cb364-7" aria-hidden="true" tabindex="-1"></a>    b <span class="op">=</span> Rectangle(<span class="dv">1</span>, <span class="dv">2</span>)</span>
+<span id="cb364-8"><a href="#cb364-8" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(a.width <span class="op">==</span> b.width)</span>
+<span id="cb364-9"><a href="#cb364-9" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(a <span class="op">==</span> b)</span>
+<span id="cb364-10"><a href="#cb364-10" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(a)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>למה השינוי של הרוחב שינה את השטח?</p></li>
+<li><p>התשובה של ההשוואה האחרונה היא שקר, למרות שלשני המלבנים יש אותו רוחב ואותו גובה. למה, לדעתכם?</p></li>
+<li><p>מחקו את המילה מהסעיף השני ברשימה שלמעלה מהשורה שבה מוגדרת המתודה של השטח, והריצו. מה הודעת השגיאה? החזירו אותה.</p></li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – הניחושים, התוצאות, והתשובות לסעיפים 3 עד 5.</p>
+</section>
+<section id="חלק-ב-עוד-מתודות-ועוד-מחלקה" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-עוד-מתודות-ועוד-מחלקה">חלק ב: עוד מתודות ועוד מחלקה</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<ol type="1">
+<li><p>הוסיפו למחלקה מתודה שמחזירה את ההיקף של המלבן:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb365"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb365-1"><a href="#cb365-1" aria-hidden="true" tabindex="-1"></a>perimeter</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>כתבו מחלקה של עיגול, שנוצרת עם רדיוס, ויש לה אותן שתי מתודות: שטח והיקף. את המספר פאי אפשר לקבל מהמודול של המתמטיקה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb366"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb366-1"><a href="#cb366-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb366-2"><a href="#cb366-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb366-3"><a href="#cb366-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(math.pi)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>בדיקה:</p>
+<pre class="text"><code>Rectangle(3, 4): area 12, perimeter 14
+Circle(1): area 3.14159
+Circle(2): perimeter 12.566</code></pre></li>
+<li><p>בנו רשימה של כמה צורות, מלבנים ועיגולים, וחשבו בלולאה את סכום השטחים שלהן. למשל, הסכום של מלבן של 3 על 4, עיגול ברדיוס 1, ומלבן של 2 על 2, הוא בערך 19.14.</p></li>
+<li><p>בלולאה קראתם לאותה מתודה על אובייקטים ממחלקות שונות. איך פייתון יודע איזו מתודה להפעיל בכל פעם?</p></li>
+</ol>
+<p><strong>להגשה:</strong> המחלקות והבדיקות בקובץ <code>shapes.py</code> שכתבתם. בקובץ התשובות – התשובה לסעיף 5.</p>
+</section>
+<section id="בדקו-את-עצמכם-18" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-18">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>מה יודפס?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb368"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb368-1"><a href="#cb368-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Counter:</span>
+<span id="cb368-2"><a href="#cb368-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>):</span>
+<span id="cb368-3"><a href="#cb368-3" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.value <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb368-4"><a href="#cb368-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb368-5"><a href="#cb368-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> add(<span class="va">self</span>):</span>
+<span id="cb368-6"><a href="#cb368-6" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.value <span class="op">=</span> <span class="va">self</span>.value <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb368-7"><a href="#cb368-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb368-8"><a href="#cb368-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb368-9"><a href="#cb368-9" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> Counter()</span>
+<span id="cb368-10"><a href="#cb368-10" aria-hidden="true" tabindex="-1"></a>c.add()</span>
+<span id="cb368-11"><a href="#cb368-11" aria-hidden="true" tabindex="-1"></a>c.add()</span>
+<span id="cb368-12"><a href="#cb368-12" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> Counter()</span>
+<span id="cb368-13"><a href="#cb368-13" aria-hidden="true" tabindex="-1"></a>d.add()</span>
+<span id="cb368-14"><a href="#cb368-14" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(c.value, d.value)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>במחלקה הבאה יש טעות. מה יקרה כשננסה להדפיס את הרדיוס של עיגול?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb369"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb369-1"><a href="#cb369-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Circle:</span>
+<span id="cb369-2"><a href="#cb369-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, radius):</span>
+<span id="cb369-3"><a href="#cb369-3" aria-hidden="true" tabindex="-1"></a>        radius <span class="op">=</span> radius</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>מה ההבדל בין מחלקה לבין אובייקט?</p></li>
+</ol>
+</section>
+</section>
+<section id="תרגיל-50-לצייר-בקובץ" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-50-לצייר-בקובץ">תרגיל 50 – לצייר בקובץ</h2>
+<p>הפורמט <strong>SVG</strong> הוא פורמט של תמונות, שהוא בעצם קובץ טקסט. כל צורה בתמונה היא שורה בקובץ, ודפדפן יודע להציג אותו.</p>
+<section id="חלק-א-תמונה-ביד" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-תמונה-ביד">חלק א: תמונה ביד</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><p>צרו בעורך קובץ בשם הבא, והעתיקו אליו את התוכן שאחריו:</p>
+<pre class="text"><code>hand.svg</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb371"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb371-1"><a href="#cb371-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">svg</span> <span class="ot">xmlns=</span><span class="st">"http://www.w3.org/2000/svg"</span> <span class="ot">width=</span><span class="st">"200"</span> <span class="ot">height=</span><span class="st">"100"</span>&gt;</span>
+<span id="cb371-2"><a href="#cb371-2" aria-hidden="true" tabindex="-1"></a>  &lt;<span class="kw">rect</span> <span class="ot">x=</span><span class="st">"10"</span> <span class="ot">y=</span><span class="st">"10"</span> <span class="ot">width=</span><span class="st">"80"</span> <span class="ot">height=</span><span class="st">"50"</span> <span class="ot">fill=</span><span class="st">"orange"</span> /&gt;</span>
+<span id="cb371-3"><a href="#cb371-3" aria-hidden="true" tabindex="-1"></a>  &lt;<span class="kw">circle</span> <span class="ot">cx=</span><span class="st">"150"</span> <span class="ot">cy=</span><span class="st">"50"</span> <span class="ot">r=</span><span class="st">"30"</span> <span class="ot">fill=</span><span class="st">"steelblue"</span> /&gt;</span>
+<span id="cb371-4"><a href="#cb371-4" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">svg</span>&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>פתחו את הקובץ בדפדפן. אפשר מהטרמינל:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb372"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb372-1"><a href="#cb372-1" aria-hidden="true" tabindex="-1"></a><span class="ex">explorer</span> hand.svg</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>שנו את המספרים ואת הצבעים, שמרו ורעננו את הדפדפן. מאיפה מתחילים לספור את הציר האנכי: מלמעלה או מלמטה?</p></li>
+</ol>
+<p><strong>להגשה:</strong> הקובץ <code>hand.svg</code> ששיניתם. בקובץ התשובות – התשובה לסעיף 3.</p>
+</section>
+<section id="חלק-ב-צורות-שמציירות-את-עצמן" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-צורות-שמציירות-את-עצמן">חלק ב: צורות שמציירות את עצמן</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<ol type="1">
+<li><p>שנו את המחלקות בקובץ של תרגיל 49: לכל צורה יש עכשיו גם מיקום וצבע. המלבן נוצר עם הפינה השמאלית העליונה, רוחב, גובה וצבע. העיגול נוצר עם המרכז, רדיוס וצבע.</p></li>
+<li><p>הוסיפו לכל מחלקה מתודה שמחזירה את השורה של הצורה בקובץ, כמחרוזת:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb373"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb373-1"><a href="#cb373-1" aria-hidden="true" tabindex="-1"></a>to_svg</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>למשל, עבור מלבן כזה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb374"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb374-1"><a href="#cb374-1" aria-hidden="true" tabindex="-1"></a>Rectangle(<span class="dv">10</span>, <span class="dv">10</span>, <span class="dv">80</span>, <span class="dv">50</span>, <span class="st">"orange"</span>).to_svg()</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>המתודה מחזירה:</p>
+<pre class="text"><code>&lt;rect x="10" y="10" width="80" height="50" fill="orange" /&gt;</code></pre></li>
+<li><p>הוסיפו למודול פונקציה שמקבלת רשימה של צורות, שם של קובץ, רוחב וגובה, וכותבת את התמונה לקובץ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb376"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb376-1"><a href="#cb376-1" aria-hidden="true" tabindex="-1"></a>save_svg</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>בקובץ הבא, ציירו רמזור: מלבן שחור, ובתוכו שלושה עיגולים, אדום, צהוב וירוק, אחד מתחת לשני. שמרו אותו בקובץ בשם הבא, ופתחו אותו בדפדפן.</p>
+<pre class="text"><code>ex50_traffic_light.py</code></pre>
+<pre class="text"><code>traffic_light.svg</code></pre></li>
+<li><p>במחרוזת של המתודה יש מירכאות כפולות בתוך המחרוזת. איך כתבתם אותה כך שזה עובד?</p></li>
+</ol>
+<p><strong>להגשה:</strong> הקבצים <code>shapes.py</code>, <code>ex50_traffic_light.py</code> ו-<code>traffic_light.svg</code> שיצרתם. בקובץ התשובות – התשובה לסעיף 5.</p>
+</section>
+<section id="חלק-ג-נגד" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-נגד">חלק ג: נגד</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<ol type="1">
+<li>בעזרת המחלקות שלכם והמילון מתרגיל 46, ציירו נגד עם שלושה פסי צבע: הגוף מלבן בצבע בז', הפסים מלבנים צרים, ושני חוטים בצדדים. ערך הנגד מתקבל מהמשתמש, כמו בחלק ג של תרגיל 46.</li>
+<li>אם אתם נתקעים, היעזרו בכלי בינה מלאכותית, אבל רק לחלק שבו נתקעתם, ולא לכל התוכנית.</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ <code>ex50_resistor.py</code> – התוכנית. בקובץ התשובות – במה נעזרתם בכלי, אם נעזרתם.</p>
+</section>
+</section>
+<section id="תרגיל-51-ירושה-ולולאה-בתוך-לולאה" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-51-ירושה-ולולאה-בתוך-לולאה">תרגיל 51 – ירושה, ולולאה בתוך לולאה</h2>
+<p>לכל הצורות יש משהו משותף: לכולן יש צבע, ולכולן יש מתודה שמציירת אותן. אפשר לכתוב את החלק המשותף פעם אחת, במחלקה כללית, ולתת למחלקות האחרות <strong>לרשת</strong> ממנה:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb379"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb379-1"><a href="#cb379-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Shape:</span>
+<span id="cb379-2"><a href="#cb379-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, color):</span>
+<span id="cb379-3"><a href="#cb379-3" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.color <span class="op">=</span> color</span>
+<span id="cb379-4"><a href="#cb379-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb379-5"><a href="#cb379-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb379-6"><a href="#cb379-6" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Circle(Shape):</span>
+<span id="cb379-7"><a href="#cb379-7" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, x, y, radius, color):</span>
+<span id="cb379-8"><a href="#cb379-8" aria-hidden="true" tabindex="-1"></a>        <span class="bu">super</span>().<span class="fu">__init__</span>(color)</span>
+<span id="cb379-9"><a href="#cb379-9" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.x <span class="op">=</span> x</span>
+<span id="cb379-10"><a href="#cb379-10" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.y <span class="op">=</span> y</span>
+<span id="cb379-11"><a href="#cb379-11" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.radius <span class="op">=</span> radius</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li>שם המחלקה הכללית כתוב בסוגריים, אחרי שם המחלקה שיורשת ממנה.</li>
+<li>הפקודה בשורה הראשונה בתוך הפונקציה של העיגול קוראת לפונקציה המקבילה של המחלקה הכללית, ששומרת את הצבע.</li>
+</ul>
+<section id="חלק-א-מחלקה-כללית" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-מחלקה-כללית">חלק א: מחלקה כללית</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<ol type="1">
+<li><p>הוסיפו למודול מחלקה כללית של צורה, ושנו את המלבן ואת העיגול כך שירשו ממנה.</p></li>
+<li><p>הוסיפו שתי מחלקות חדשות, שגם הן יורשות מהמחלקה הכללית: קו, שנוצר עם שתי נקודות וצבע, וטקסט, שנוצר עם נקודה, הטקסט עצמו וצבע. השורות שלהן בקובץ נראות כך:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb380"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb380-1"><a href="#cb380-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">line</span> <span class="ot">x1=</span><span class="st">"0"</span> <span class="ot">y1=</span><span class="st">"110"</span> <span class="ot">x2=</span><span class="st">"300"</span> <span class="ot">y2=</span><span class="st">"110"</span> <span class="ot">stroke=</span><span class="st">"gray"</span> /&gt;</span>
+<span id="cb380-2"><a href="#cb380-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">text</span> <span class="ot">x=</span><span class="st">"10"</span> <span class="ot">y=</span><span class="st">"130"</span> <span class="ot">fill=</span><span class="st">"black"</span> <span class="ot">font-family=</span><span class="st">"Arial"</span> <span class="ot">font-size=</span><span class="st">"12"</span>&gt;Hello&lt;/<span class="kw">text</span>&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>הריצו שוב את הרמזור מתרגיל 50. האם הוא עדיין עובד?</p></li>
+</ol>
+<p><strong>להגשה:</strong> המחלקות בקובץ <code>shapes.py</code> שכתבתם. בקובץ התשובות – התשובה לסעיף 3.</p>
+</section>
+<section id="חלק-ב-לוח-שחמט" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-לוח-שחמט">חלק ב: לוח שחמט</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>בקובץ הבא:</p>
+<pre class="text"><code>ex51_board.py</code></pre>
+<ol type="1">
+<li>ציירו לוח שחמט של שמונה על שמונה משבצות, בעזרת לולאה על השורות, ובתוכה לולאה על העמודות. צבע המשבצת נקבע לפי הזוגיות של סכום מספר השורה ומספר העמודה.</li>
+<li>כמה פעמים רצה השורה שבתוך הלולאה הפנימית? כמה משבצות כהות יש?</li>
+<li>ציירו בקובץ נוסף שורה של שמונה עיגולים, שכל אחד גדול מהקודם, עם קו מתחתם, וטקסט.</li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex51_board.py</code>, והקבצים <code>board.svg</code> ו-<code>circles.svg</code> שהיא יצרה. בקובץ התשובות – התשובות לסעיף 2.</p>
+</section>
+<section id="בדקו-את-עצמכם-19" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-19">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>כמה פעמים תודפס המילה?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb382"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb382-1"><a href="#cb382-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">3</span>):</span>
+<span id="cb382-2"><a href="#cb382-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">4</span>):</span>
+<span id="cb382-3"><a href="#cb382-3" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">"hi"</span>)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>למה כדאי לשמור את הצבע במחלקה הכללית, ולא בכל מחלקה בנפרד?</p></li>
+<li><p>במחלקה שיורשת, מה יקרה אם נשכח את השורה שקוראת לפונקציה של המחלקה הכללית?</p></li>
+</ol>
+</section>
+</section>
+<section id="תרגיל-52-גרף-של-מפלס-הכנרת" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-52-גרף-של-מפלס-הכנרת">תרגיל 52 – גרף של מפלס הכנרת</h2>
+<p>בתרגיל הזה תשתמשו כמעט בכל מה שלמדנו: קובץ, מילון, פונקציות, מחלקות ולולאות. התוצאה היא גרף של המפלס הממוצע של הכנרת בכל שנה, מ-1967 עד 2025.</p>
+<section id="חלק-א-מספרים-לפיקסלים" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-מספרים-לפיקסלים">חלק א: מספרים לפיקסלים</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>כדי לצייר, צריך להפוך שנה למיקום על הציר האופקי, ומפלס למיקום על הציר האנכי. זו המרה קווית מטווח אחד לטווח אחר, כמו המרה ממעלות צלזיוס לפרנהייט.</p>
+<ol type="1">
+<li><p>כתבו פונקציה שמקבלת ערך, את הטווח שלו, ואת הטווח החדש, ומחזירה את הערך בטווח החדש:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb383"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb383-1"><a href="#cb383-1" aria-hidden="true" tabindex="-1"></a>scale(value, from_low, from_high, to_low, to_high)</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<p>בדיקה:</p>
+<pre class="text"><code>scale(5, 0, 10, 0, 100)        50.0
+scale(0, 0, 100, 32, 212)      32.0
+scale(100, 0, 100, 32, 212)    212.0</code></pre></li>
+<li><p>הגרף ברוחב 800 וגובה 400, עם שוליים: 60 משמאל, 20 מימין, 20 למעלה ו-40 למטה. כתבו בעזרת הפונקציה שתי פונקציות: אחת שמחזירה את המיקום האופקי של שנה, ואחת שמחזירה את המיקום האנכי של מפלס, בטווח של מינוס 215.5 עד מינוס 208.</p></li>
+<li><p>בציר האנכי בקובץ, המספרים גדלים כלפי מטה. איך דאגתם שהמפלס הגבוה יופיע למעלה?</p>
+<p>בדיקה: השנה 1967 צריכה להיות במיקום 60, השנה 2025 במיקום 780, המפלס מינוס 208 במיקום 20, והמפלס מינוס 215.5 במיקום 360.</p></li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ <code>ex52_chart.py</code> – הפונקציות. בקובץ התשובות – התשובה לסעיף 3.</p>
+</section>
+<section id="חלק-ב-הגרף" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-הגרף">חלק ב: הגרף</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<ol type="1">
+<li><p>הוסיפו למודול של הצורות מחלקה של קו שבור, שנוצרת עם רשימה של נקודות, כל נקודה טאפל של שני מספרים, וצבע. השורה שלה בקובץ נראית כך:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb385"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb385-1"><a href="#cb385-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">polyline</span> <span class="ot">points=</span><span class="st">"60.0,74.2 72.4,78.9 84.8,65.6"</span> <span class="ot">fill=</span><span class="st">"none"</span> <span class="ot">stroke=</span><span class="st">"steelblue"</span> <span class="ot">stroke-width=</span><span class="st">"2"</span> /&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>בעזרת המילון של הרשימות מתרגיל 47, חשבו את המפלס הממוצע של כל שנה, והפכו כל שנה לנקודה.</p></li>
+<li><p>ציירו את הגרף: הקו השבור, שלושת הקווים החשובים מההתחלה של נושא הכנרת עם השמות שלהם, ותוויות של המפלסים בצד ושל השנים למטה, כל עשר שנים.</p></li>
+<li><p>שמרו את הגרף בקובץ בשם הבא, ופתחו אותו בדפדפן.</p>
+<pre class="text"><code>kinneret_chart.svg</code></pre></li>
+<li><p>מה רואים בגרף? באילו שנים המפלס הממוצע ירד מתחת לקו האדום התחתון?</p></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex52_chart.py</code>, המודול <code>shapes.py</code>, והקובץ <code>kinneret_chart.svg</code> שנוצר. בקובץ התשובות – התשובה לסעיף 5.</p>
+</section>
+<section id="חלק-ג-לשפר" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-לשפר">חלק ג: לשפר</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<p>בחרו שיפור אחד או יותר, ובצעו אותו. מותר להיעזר בכלי בינה מלאכותית, אבל הסבירו בהערות בקוד כל שורה שהוספתם.</p>
+<ul>
+<li>צבעו נקודות של שנים שבהן הממוצע היה מתחת לקו האדום התחתון בצבע אחר.</li>
+<li>הוסיפו קו שבור שני, של המפלס הכי נמוך בכל שנה.</li>
+<li>הוסיפו כותרת לגרף, ושמות לצירים.</li>
+<li>ציירו בגרף נפרד את מפלס ים המלח, בעזרת אותן מחלקות ואותן פונקציות.</li>
+</ul>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex52_better.py</code>, והקובץ שהיא יוצרת. בקובץ התשובות – אילו שיפורים בחרתם.</p>
+</section>
+</section>
+</section>
 <section id="נספח-התקנת-סביבת-העבודה" class="level1">
 <h1>נספח: התקנת סביבת העבודה</h1>
 <p>הדרכים להתקנה, לתרגיל 1. מספיקה אחת מהן.</p>
@@ -4669,10 +5168,10 @@ Add to PATH</code></pre></li>
 <li><p>פתחו חלון חדש של הטרמינל של חלונות. מקישים על מקש חלונות, מקלידים את המילה הבאה ולוחצים על אנטר:</p>
 <pre class="text"><code>powershell</code></pre></li>
 <li><p>הקלידו את הפקודה הבאה, שמתקינה את הגרסה האחרונה של פייתון:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb344"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb344-1"><a href="#cb344-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb392"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb392-1"><a href="#cb392-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אם נשאלתם שאלות בזמן ההתקנה, למשל האם להוסיף תיקייה למשתנה הסביבה, ענו כן.</p></li>
 <li><p>סגרו את חלון הטרמינל, פתחו חלון חדש, והקלידו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb345"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb345-1"><a href="#cb345-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb393"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb393-1"><a href="#cb393-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמורה להופיע שורה כמו זו:</p>
 <pre class="text"><code>Python 3.15.0</code></pre></li>
 </ol>
@@ -4729,9 +5228,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ה-בדיקה-סופית" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ה-בדיקה-סופית">חלק ה: בדיקה סופית</h3>
 <p>בטרמינל שבתוך העורך, הריצו את שלוש הפקודות הבאות, אחת אחרי השנייה:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb357"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb357-1"><a href="#cb357-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb357-2"><a href="#cb357-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb357-3"><a href="#cb357-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb405"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb405-1"><a href="#cb405-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb405-2"><a href="#cb405-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb405-3"><a href="#cb405-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה, ולא הודעת שגיאה.</p>
 <section id="רשימת-בדיקה" class="level4">
 <h4 class="anchored" data-anchor-id="רשימת-בדיקה">רשימת בדיקה</h4>
@@ -4748,7 +5247,7 @@ Add to PATH</code></pre></li>
 <section id="הערה-חשובה" class="level3">
 <h3 class="anchored" data-anchor-id="הערה-חשובה">הערה חשובה</h3>
 <p>אם שם המשתמש שלכם בחלונות כתוב בעברית או מכיל רווחים, ספרו למרצה. זה עלול לגרום לבעיות בהמשך, ועדיף לטפל בזה עכשיו. כדי לבדוק, הריצו בטרמינל:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb358"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb358-1"><a href="#cb358-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb406"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb406-1"><a href="#cb406-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="דרך-ב-התקנה-בפקודה-אחת-מתוך-עורך-הקוד" class="level2">
@@ -4777,11 +5276,11 @@ Add to PATH</code></pre></li>
 <p>אם מופיע שם אחר, למשל באש, לחצו על החץ הקטן שליד סימן הפלוס בחלון הטרמינל, ובחרו:</p>
 <pre class="text"><code>PowerShell</code></pre></li>
 <li><p>בדקו שכלי ההתקנה קיים:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb361"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb361-1"><a href="#cb361-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb409"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb409-1"><a href="#cb409-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמור להופיע מספר גרסה. אם מופיעה הודעה שהפקודה לא מוכרת, התקינו מהחנות של מיקרוסופט את האפליקציה הבאה, ונסו שוב:</p>
 <pre class="text"><code>App Installer</code></pre></li>
 <li><p>העתיקו את הפקודה הבאה לטרמינל, ולחצו על אנטר:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb363"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb363-1"><a href="#cb363-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb411"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb411-1"><a href="#cb411-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><p>ההתקנה לוקחת כמה דקות. בזמן ההתקנה של גיט, חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p></li>
 <li><p>בסוף, הפקודה מדפיסה את הגרסאות של כל הכלים. אם מופיעה שורה עם המילה הבאה, קראו מה כתוב בה:</p>
@@ -4807,9 +5306,9 @@ Add to PATH</code></pre></li>
 <ol type="1">
 <li><p>בעורך, פתחו טרמינל חדש. הפעם, בצד ימין של חלון הטרמינל אמור להופיע השם "באש".</p></li>
 <li><p>הריצו את שלוש הפקודות הבאות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb366"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb366-1"><a href="#cb366-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb366-2"><a href="#cb366-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb366-3"><a href="#cb366-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb414"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb414-1"><a href="#cb414-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb414-2"><a href="#cb414-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb414-3"><a href="#cb414-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה. גרסת פייתון צריכה להיות 3.12 או חדשה יותר.</p></li>
 <li><p>ודאו גם שכל הבדיקות מרשימת הבדיקה שבסוף דרך א עוברות.</p></li>
 </ol>
@@ -4820,23 +5319,23 @@ Add to PATH</code></pre></li>
 <p>זו אותה התקנה, בלי הסקריפט. השתמשו בה רק אם הסקריפט לא עבד, או אם אתם רוצים לראות כל שלב בנפרד. הריצו כל פקודה בנפרד בטרמינל של העורך, וחכו שתסתיים לפני הפקודה הבאה. אם כלי ההתקנה שואל אם אתם מסכימים לתנאי השימוש, הקלידו את האות Y ולחצו על אנטר.</p>
 <ol type="1">
 <li><p>פייתון. הפקודה מתקינה את פייתון רק עבור המשתמש שלכם, ומוסיפה אותו לנתיב החיפוש של הפקודות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb367"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb367-1"><a href="#cb367-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb415"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb415-1"><a href="#cb415-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>גיט לחלונות, עם ההגדרות של הקורס. חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb368"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb368-1"><a href="#cb368-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb416"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb416-1"><a href="#cb416-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>התוסף של פייתון לעורך:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb369"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb369-1"><a href="#cb369-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb417"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb417-1"><a href="#cb417-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>סגרו את העורך לגמרי ופתחו אותו מחדש.</p></li>
 <li><p>הגדירו את "גיט באש" כטרמינל ברירת המחדל בעורך, כמו בסעיף 3 של חלק ד בדרך א.</p></li>
 </ol>
 <p>אם גם עורך הקוד עצמו לא הותקן, אפשר להתקין אותו באותה דרך, מחלון של הטרמינל של חלונות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb370"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb370-1"><a href="#cb370-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb418"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb418-1"><a href="#cb418-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="אם-משהו-לא-עובד-1" class="level3">
 <h3 class="anchored" data-anchor-id="אם-משהו-לא-עובד-1">אם משהו לא עובד</h3>
 <section id="פייתון-מדפיס-גרסה-ישנה" class="level4">
 <h4 class="anchored" data-anchor-id="פייתון-מדפיס-גרסה-ישנה">פייתון מדפיס גרסה ישנה</h4>
 <p>כנראה שמותקנת אצלכם גרסה ישנה של פייתון, וחלונות מוצא אותה לפני הגרסה החדשה. הפקודה הבאה, בטרמינל של חלונות, מציגה את כל הגרסאות שחלונות מוצא, לפי הסדר שבו הוא מחפש:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb371"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb371-1"><a href="#cb371-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb419"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb419-1"><a href="#cb419-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אפשר להסיר את הגרסה הישנה בהגדרות של חלונות, בדף של האפליקציות המותקנות. אם אתם לא בטוחים מה להסיר, היעזרו במרצה.</p>
 </section>
 <section id="מופיעה-הודעה-שמציעה-להתקין-פייתון-מהחנות" class="level4">
@@ -4875,9 +5374,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ג-בדיקה-1" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ג-בדיקה-1">חלק ג: בדיקה</h3>
 <p>בטרמינל שבתחתית העורך, הריצו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb377"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb377-1"><a href="#cb377-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb377-2"><a href="#cb377-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb377-3"><a href="#cb377-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb425"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb425-1"><a href="#cb425-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb425-2"><a href="#cb425-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb425-3"><a href="#cb425-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>שתי הפקודות הראשונות צריכות להדפיס מספר גרסה. הפקודה האחרונה מדפיסה את התיקייה שבה אתם עובדים.</p>
 </section>
 <section id="חלק-ד-מה-שונה-מהתרגילים" class="level3">
