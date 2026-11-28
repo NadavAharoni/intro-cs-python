@@ -1,0 +1,2 @@
+# Data files: keep them byte for byte as downloaded (line endings, cp1255 encoding)
+examples/*.csv -text
