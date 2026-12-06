@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="he-IL" xml:lang="he-IL" dir="rtl"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>מבוא למדעי המחשב ושפת Python – תרגילים</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -61,15 +67,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="exercises_files/libs/clipboard/clipboard.min.js"></script>
 <script src="exercises_files/libs/quarto-html/quarto.js" type="module"></script>
 <script src="exercises_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="exercises_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="exercises_files/libs/quarto-html/popper.min.js"></script>
 <script src="exercises_files/libs/quarto-html/tippy.umd.min.js"></script>
 <script src="exercises_files/libs/quarto-html/anchor.min.js"></script>
 <link href="exercises_files/libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="exercises_files/libs/quarto-html/quarto-syntax-highlighting-8b4baf804e461d9b72633f0de59a0cac.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="exercises_files/libs/quarto-html/quarto-syntax-highlighting-bb62276ab45c84d9efd712f51ff97b5a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="exercises_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="exercises_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="exercises_files/libs/bootstrap/bootstrap-f1c5d849ae736482186d3c960a7ced31.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="exercises_files/libs/bootstrap/bootstrap-6a69643430251b619cc0525313f3a6e2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 
 
 <link rel="stylesheet" href="exercises.css">
@@ -176,6 +181,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#תרגיל-93-תנאי-פשוט" id="toc-תרגיל-93-תנאי-פשוט" class="nav-link" data-scroll-target="#תרגיל-93-תנאי-פשוט">תרגיל 93 – תנאי פשוט</a></li>
   <li><a href="#תרגיל-94-לולאה-צעד-אחר-צעד" id="toc-תרגיל-94-לולאה-צעד-אחר-צעד" class="nav-link" data-scroll-target="#תרגיל-94-לולאה-צעד-אחר-צעד">תרגיל 94 – לולאה צעד אחר צעד</a></li>
   <li><a href="#תרגיל-95-רשימות-צעד-אחר-צעד" id="toc-תרגיל-95-רשימות-צעד-אחר-צעד" class="nav-link" data-scroll-target="#תרגיל-95-רשימות-צעד-אחר-צעד">תרגיל 95 – רשימות צעד אחר צעד</a></li>
+  <li><a href="#תרגיל-96-לבנות-רשימות-ולגשת-אליהן" id="toc-תרגיל-96-לבנות-רשימות-ולגשת-אליהן" class="nav-link" data-scroll-target="#תרגיל-96-לבנות-רשימות-ולגשת-אליהן">תרגיל 96 – לבנות רשימות ולגשת אליהן</a></li>
   </ul></li>
   <li><a href="#נספח-גיטהאב-קופיילוט-ובינה-מלאכותית" id="toc-נספח-גיטהאב-קופיילוט-ובינה-מלאכותית" class="nav-link" data-scroll-target="#נספח-גיטהאב-קופיילוט-ובינה-מלאכותית">נספח: גיטהאב, קופיילוט ובינה מלאכותית</a>
   <ul class="collapse">
@@ -214,7 +220,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p><strong>עודכן לאחרונה: 29.11.2026</strong></p>
+<p><strong>עודכן לאחרונה: 6.12.2026</strong></p>
 <p>התרגילים של הקורס מרוכזים בקובץ הזה. המטלות ב-Moodle יהיו מתוך הקובץ הזה, למשל "תרגילים 1 עד 11".</p>
 <p>הקובץ יעודכן במהלך הסמסטר.</p>
 <section id="הנחיות-כלליות" class="level1">
@@ -4987,9 +4993,9 @@ Circle(2): perimeter 12.566</code></pre></li>
 <ol type="1">
 <li><p>צרו בעורך קובץ בשם הבא, והעתיקו אליו את התוכן שאחריו:</p>
 <pre class="text"><code>hand.svg</code></pre>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb377"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb377-1"><a href="#cb377-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">svg</span><span class="ot"> xmlns=</span><span class="st">"http://www.w3.org/2000/svg"</span><span class="ot"> width=</span><span class="st">"200"</span><span class="ot"> height=</span><span class="st">"100"</span>&gt;</span>
-<span id="cb377-2"><a href="#cb377-2" aria-hidden="true" tabindex="-1"></a>  &lt;<span class="kw">rect</span><span class="ot"> x=</span><span class="st">"10"</span><span class="ot"> y=</span><span class="st">"10"</span><span class="ot"> width=</span><span class="st">"80"</span><span class="ot"> height=</span><span class="st">"50"</span><span class="ot"> fill=</span><span class="st">"orange"</span> /&gt;</span>
-<span id="cb377-3"><a href="#cb377-3" aria-hidden="true" tabindex="-1"></a>  &lt;<span class="kw">circle</span><span class="ot"> cx=</span><span class="st">"150"</span><span class="ot"> cy=</span><span class="st">"50"</span><span class="ot"> r=</span><span class="st">"30"</span><span class="ot"> fill=</span><span class="st">"steelblue"</span> /&gt;</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb377"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb377-1"><a href="#cb377-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">svg</span> <span class="ot">xmlns=</span><span class="st">"http://www.w3.org/2000/svg"</span> <span class="ot">width=</span><span class="st">"200"</span> <span class="ot">height=</span><span class="st">"100"</span>&gt;</span>
+<span id="cb377-2"><a href="#cb377-2" aria-hidden="true" tabindex="-1"></a>  &lt;<span class="kw">rect</span> <span class="ot">x=</span><span class="st">"10"</span> <span class="ot">y=</span><span class="st">"10"</span> <span class="ot">width=</span><span class="st">"80"</span> <span class="ot">height=</span><span class="st">"50"</span> <span class="ot">fill=</span><span class="st">"orange"</span> /&gt;</span>
+<span id="cb377-3"><a href="#cb377-3" aria-hidden="true" tabindex="-1"></a>  &lt;<span class="kw">circle</span> <span class="ot">cx=</span><span class="st">"150"</span> <span class="ot">cy=</span><span class="st">"50"</span> <span class="ot">r=</span><span class="st">"30"</span> <span class="ot">fill=</span><span class="st">"steelblue"</span> /&gt;</span>
 <span id="cb377-4"><a href="#cb377-4" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">svg</span>&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>פתחו את הקובץ בדפדפן. אפשר מהטרמינל:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb378"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb378-1"><a href="#cb378-1" aria-hidden="true" tabindex="-1"></a><span class="ex">explorer</span> hand.svg</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
@@ -5051,8 +5057,8 @@ Circle(2): perimeter 12.566</code></pre></li>
 <ol type="1">
 <li><p>הוסיפו למודול מחלקה כללית של צורה, ושנו את המלבן ואת העיגול כך שירשו ממנה.</p></li>
 <li><p>הוסיפו שתי מחלקות חדשות, שגם הן יורשות מהמחלקה הכללית: קו, שנוצר עם שתי נקודות וצבע, וטקסט, שנוצר עם נקודה, הטקסט עצמו וצבע. השורות שלהן בקובץ נראות כך:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb386"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb386-1"><a href="#cb386-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">line</span><span class="ot"> x1=</span><span class="st">"0"</span><span class="ot"> y1=</span><span class="st">"110"</span><span class="ot"> x2=</span><span class="st">"300"</span><span class="ot"> y2=</span><span class="st">"110"</span><span class="ot"> stroke=</span><span class="st">"gray"</span> /&gt;</span>
-<span id="cb386-2"><a href="#cb386-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">text</span><span class="ot"> x=</span><span class="st">"10"</span><span class="ot"> y=</span><span class="st">"130"</span><span class="ot"> fill=</span><span class="st">"black"</span><span class="ot"> font-family=</span><span class="st">"Arial"</span><span class="ot"> font-size=</span><span class="st">"12"</span>&gt;Hello&lt;/<span class="kw">text</span>&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb386"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb386-1"><a href="#cb386-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">line</span> <span class="ot">x1=</span><span class="st">"0"</span> <span class="ot">y1=</span><span class="st">"110"</span> <span class="ot">x2=</span><span class="st">"300"</span> <span class="ot">y2=</span><span class="st">"110"</span> <span class="ot">stroke=</span><span class="st">"gray"</span> /&gt;</span>
+<span id="cb386-2"><a href="#cb386-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">text</span> <span class="ot">x=</span><span class="st">"10"</span> <span class="ot">y=</span><span class="st">"130"</span> <span class="ot">fill=</span><span class="st">"black"</span> <span class="ot">font-family=</span><span class="st">"Arial"</span> <span class="ot">font-size=</span><span class="st">"12"</span>&gt;Hello&lt;/<span class="kw">text</span>&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>הריצו שוב את הרמזור מתרגיל 81. האם הוא עדיין עובד?</p></li>
 </ol>
 <p><strong>להגשה:</strong> המחלקות בקובץ <code>shapes.py</code> שכתבתם. בקובץ התשובות – התשובה לסעיף 3.</p>
@@ -5107,7 +5113,7 @@ scale(100, 0, 100, 32, 212)    212.0</code></pre></li>
 <p><strong>בלי בינה מלאכותית.</strong></p>
 <ol type="1">
 <li><p>הוסיפו למודול של הצורות מחלקה של קו שבור, שנוצרת עם רשימה של נקודות, כל נקודה טאפל של שני מספרים, וצבע. השורה שלה בקובץ נראית כך:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb391"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb391-1"><a href="#cb391-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">polyline</span><span class="ot"> points=</span><span class="st">"60.0,74.2 72.4,78.9 84.8,65.6"</span><span class="ot"> fill=</span><span class="st">"none"</span><span class="ot"> stroke=</span><span class="st">"steelblue"</span><span class="ot"> stroke-width=</span><span class="st">"2"</span> /&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb391"><pre class="sourceCode xml code-with-copy"><code class="sourceCode xml"><span id="cb391-1"><a href="#cb391-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">polyline</span> <span class="ot">points=</span><span class="st">"60.0,74.2 72.4,78.9 84.8,65.6"</span> <span class="ot">fill=</span><span class="st">"none"</span> <span class="ot">stroke=</span><span class="st">"steelblue"</span> <span class="ot">stroke-width=</span><span class="st">"2"</span> /&gt;</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>בעזרת המילון של הרשימות מתרגיל 61, חשבו את המפלס הממוצע של כל שנה, והפכו כל שנה לנקודה.</p></li>
 <li><p>ציירו את הגרף: הקו השבור, שלושת הקווים החשובים מההתחלה של נושא הכנרת עם השמות שלהם, ותוויות של המפלסים בצד ושל השנים למטה, כל עשר שנים.</p></li>
 <li><p>שמרו את הגרף בקובץ בשם הבא, ופתחו אותו בדפדפן.</p>
@@ -5555,6 +5561,105 @@ Grade 4: 60</code></pre></li>
 </ol>
 </section>
 </section>
+<section id="תרגיל-96-לבנות-רשימות-ולגשת-אליהן" class="level2">
+<h2 class="anchored" data-anchor-id="תרגיל-96-לבנות-רשימות-ולגשת-אליהן">תרגיל 96 – לבנות רשימות ולגשת אליהן</h2>
+<p>בתרגיל הזה תכתבו בעצמכם את כל הקוד. בכל סעיף, הדפיסו את התוצאה, ובדקו שהיא מה שציפיתם. אפשר להיעזר בדוגמאות מהשיעור, בקובץ הבא:</p>
+<pre class="text"><code>examples/lists_01.py</code></pre>
+<section id="חלק-א-ליצור-רשימה-ולגשת-אליה" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-א-ליצור-רשימה-ולגשת-אליה">חלק א: ליצור רשימה ולגשת אליה</h3>
+<p><strong>בלי בינה מלאכותית.</strong> כבו את ההשלמות של קופיילוט בזמן שאתם כותבים.</p>
+<p>בקובץ הבא:</p>
+<pre class="text"><code>ex96_lists.py</code></pre>
+<ol type="1">
+<li><p>צרו רשימה של ערכי נגדים, באום:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb449"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb449-1"><a href="#cb449-1" aria-hidden="true" tabindex="-1"></a>resistors <span class="op">=</span> [<span class="dv">100</span>, <span class="dv">220</span>, <span class="dv">330</span>, <span class="dv">470</span>, <span class="dv">1000</span>]</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>הדפיסו את הנגד הראשון, ואת מספר הנגדים ברשימה.</p></li>
+<li><p>הדפיסו את הנגד האחרון בשתי דרכים: פעם עם המספר של המקום שלו, ופעם עם מספר שלילי.</p></li>
+<li><p>שנו את הנגד השלישי ל-390, והדפיסו את כל הרשימה.</p></li>
+<li><p>הוסיפו לסוף הרשימה נגד של 2200, והדפיסו שוב את הרשימה ואת מספר הנגדים.</p>
+<p>בדיקה:</p>
+<pre class="text"><code>[100, 220, 390, 470, 1000, 2200] 6</code></pre></li>
+<li><p>בעזרת חיתוך, הדפיסו:</p>
+<ul>
+<li>את שלושת הנגדים הראשונים.</li>
+<li>את שני הנגדים האחרונים.</li>
+<li>נגד אחד כן ואחד לא, מההתחלה:</li>
+</ul>
+<pre class="text"><code>[100, 390, 1000]</code></pre></li>
+<li><p>הדפיסו, בעזרת מחרוזת עם האות שלפני המירכאות, את השורה הבאה. המספרים צריכים להגיע מהרשימה, ולא להיות כתובים בקוד:</p>
+<pre class="text"><code>There are 6 resistors. The first is 100 Ohm.</code></pre></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex96_lists.py</code> שכתבתם.</p>
+</section>
+<section id="חלק-ב-לבנות-רשימות-בלי-לכתוב-כל-ערך" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ב-לבנות-רשימות-בלי-לכתוב-כל-ערך">חלק ב: לבנות רשימות בלי לכתוב כל ערך</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>באותו הקובץ, בכל סעיף כתבו שורה אחת שבונה את הרשימה, והדפיסו אותה:</p>
+<ol type="1">
+<li>רשימה של שמונה אפסים, בעזרת כפל.</li>
+<li>בעזרת טווח והפונקציה שהופכת אותו לרשימה:
+<ul>
+<li>המספרים מ-0 עד 9.</li>
+<li>המספרים הזוגיים מ-0 עד 20, כולל 20.</li>
+<li>המספרים 10, 20, 30, ... עד 100, כולל 100.</li>
+<li>אתגר: ספירה לאחור, מ-10 עד 1.</li>
+</ul></li>
+<li>צרו שתי רשימות של נגדים, וחברו אותן לרשימה אחת.</li>
+<li>הדפיסו טווח כמו שהוא, בלי להפוך אותו לרשימה, ואחר כך את אותו טווח אחרי שהפכתם אותו לרשימה. מה ההבדל בהדפסה? מה הטווח שומר, לדעתכם?</li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex96_lists.py</code> שכתבתם. בקובץ התשובות – התשובה לסעיף 4.</p>
+</section>
+<section id="חלק-ג-להעתיק-רשימה" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ג-להעתיק-רשימה">חלק ג: להעתיק רשימה</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>בקובץ הבא:</p>
+<pre class="text"><code>ex96_copy.py</code></pre>
+<ol type="1">
+<li><p>צרו רשימה בשם הבא, עם שלושה מספרים:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb454"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb454-1"><a href="#cb454-1" aria-hidden="true" tabindex="-1"></a>a</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>צרו משתנה שני, בהשמה רגילה של הרשימה הראשונה. צרו משתנה שלישי, בעזרת חיתוך של כל הרשימה הראשונה.</p></li>
+<li><p>שנו ערך אחד במשתנה השני, וערך אחר במשתנה השלישי.</p></li>
+<li><p>הדפיסו את שלוש הרשימות. איזו מהן השתנתה, ואיזו לא? הסבירו למה.</p></li>
+<li><p>צרו משתנה של מספר, העתיקו אותו בהשמה למשתנה אחר, ושנו את המשתנה הראשון. האם המשתנה השני השתנה? למה זה שונה ממה שקרה עם הרשימה?</p></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex96_copy.py</code> שכתבתם. בקובץ התשובות – התשובות לסעיפים 4 ו-5.</p>
+</section>
+<section id="חלק-ד-מחרוזת-היא-לא-רשימה" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ד-מחרוזת-היא-לא-רשימה">חלק ד: מחרוזת היא לא רשימה</h3>
+<p><strong>בלי בינה מלאכותית.</strong></p>
+<p>בקובץ הבא:</p>
+<pre class="text"><code>ex96_strings.py</code></pre>
+<ol type="1">
+<li><p>צרו מחרוזת:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb456"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb456-1"><a href="#cb456-1" aria-hidden="true" tabindex="-1"></a>word <span class="op">=</span> <span class="st">"resistor"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>הדפיסו את התו הראשון, את התו האחרון, את שלושת התווים הראשונים, ואת האורך של המחרוזת.</p></li>
+<li><p>נסו לשנות את התו הראשון לאות גדולה, כמו שמשנים ערך ברשימה. מה הודעת השגיאה? העתיקו אותה לקובץ התשובות, ואחר כך הפכו את השורה להערה.</p></li>
+<li><p>בנו מחרוזת חדשה, שמתחילה באות גדולה, בעזרת חיבור של מחרוזות וחיתוך. הדפיסו אותה:</p>
+<pre class="text"><code>Resistor</code></pre></li>
+</ol>
+<p><strong>להגשה:</strong> התוכנית בקובץ <code>ex96_strings.py</code> שכתבתם. בקובץ התשובות – הודעת השגיאה מסעיף 3.</p>
+</section>
+<section id="חלק-ה-שאלו-את-הבינה-המלאכותית" class="level3">
+<h3 class="anchored" data-anchor-id="חלק-ה-שאלו-את-הבינה-המלאכותית">חלק ה: שאלו את הבינה המלאכותית</h3>
+<p><strong>עם בינה מלאכותית.</strong></p>
+<ol type="1">
+<li>בקשו מכלי בינה מלאכותית חמש שאלות קצרות של "מה יודפס?" על רשימות: גישה, חיתוך, כפל, והעתקה. בקשו שלא יגלה את התשובות.</li>
+<li>ענו בלי להריץ, ואז הריצו ובדקו. על איזו שאלה טעיתם, ולמה?</li>
+</ol>
+<p><strong>להגשה:</strong> בקובץ התשובות – השאלות, התשובות שלכם, והתוצאות.</p>
+</section>
+<section id="בדקו-את-עצמכם-27" class="level3">
+<h3 class="anchored" data-anchor-id="בדקו-את-עצמכם-27">בדקו את עצמכם</h3>
+<p>ענו בלי להריץ ובלי עזרה:</p>
+<ol type="1">
+<li><p>איך מקבלים את הערך האחרון ברשימה, בלי לדעת כמה ערכים יש בה? כתבו שתי דרכים.</p></li>
+<li><p>מה ההבדל בין שתי השורות הבאות?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb458"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb458-1"><a href="#cb458-1" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> a</span>
+<span id="cb458-2"><a href="#cb458-2" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> a[:]</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>אפשר לשנות ערך ברשימה. אפשר לשנות תו במחרוזת?</p></li>
+</ol>
+</section>
+</section>
 </section>
 <section id="נספח-גיטהאב-קופיילוט-ובינה-מלאכותית" class="level1">
 <h1>נספח: גיטהאב, קופיילוט ובינה מלאכותית</h1>
@@ -5595,7 +5700,7 @@ Grade 4: 60</code></pre></li>
 <li><p>צרו קובץ חדש בשם הבא:</p>
 <pre class="text"><code>ex100_copilot.py</code></pre></li>
 <li><p>כתבו בו את ההערה הבאה, ולחצו על אנטר בסופה:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb450"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb450-1"><a href="#cb450-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ask the user for a temperature in Celsius and print it in Fahrenheit</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb462"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb462-1"><a href="#cb462-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ask the user for a temperature in Celsius and print it in Fahrenheit</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>אחרי רגע תופיע הצעה בצבע אפור. כדי לקבל אותה, לחצו על טאב. כדי לדחות אותה, לחצו על אסקייפ.</p></li>
 <li><p>המשיכו לקבל הצעות עד שהתוכנית שלמה, והריצו אותה.</p></li>
 </ol>
@@ -5722,10 +5827,10 @@ Add to PATH</code></pre></li>
 <li><p>פתחו חלון חדש של הטרמינל של חלונות. מקישים על מקש חלונות, מקלידים את המילה הבאה ולוחצים על אנטר:</p>
 <pre class="text"><code>powershell</code></pre></li>
 <li><p>הקלידו את הפקודה הבאה, שמתקינה את הגרסה האחרונה של פייתון:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb457"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb457-1"><a href="#cb457-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb469"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb469-1"><a href="#cb469-1" aria-hidden="true" tabindex="-1"></a><span class="ex">py</span> install</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אם נשאלתם שאלות בזמן ההתקנה, למשל האם להוסיף תיקייה למשתנה הסביבה, ענו כן.</p></li>
 <li><p>סגרו את חלון הטרמינל, פתחו חלון חדש, והקלידו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb458"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb458-1"><a href="#cb458-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb470"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb470-1"><a href="#cb470-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמורה להופיע שורה כמו זו:</p>
 <pre class="text"><code>Python 3.15.0</code></pre></li>
 </ol>
@@ -5782,9 +5887,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ה-בדיקה-סופית" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ה-בדיקה-סופית">חלק ה: בדיקה סופית</h3>
 <p>בטרמינל שבתוך העורך, הריצו את שלוש הפקודות הבאות, אחת אחרי השנייה:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb470"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb470-1"><a href="#cb470-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb470-2"><a href="#cb470-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb470-3"><a href="#cb470-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb482"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb482-1"><a href="#cb482-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb482-2"><a href="#cb482-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb482-3"><a href="#cb482-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה, ולא הודעת שגיאה.</p>
 <section id="רשימת-בדיקה" class="level4">
 <h4 class="anchored" data-anchor-id="רשימת-בדיקה">רשימת בדיקה</h4>
@@ -5801,7 +5906,7 @@ Add to PATH</code></pre></li>
 <section id="הערה-חשובה" class="level3">
 <h3 class="anchored" data-anchor-id="הערה-חשובה">הערה חשובה</h3>
 <p>אם שם המשתמש שלכם בחלונות כתוב בעברית או מכיל רווחים, ספרו למרצה. זה עלול לגרום לבעיות בהמשך, ועדיף לטפל בזה עכשיו. כדי לבדוק, הריצו בטרמינל:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb471"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb471-1"><a href="#cb471-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb483"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb483-1"><a href="#cb483-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="va">$HOME</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="דרך-ב-התקנה-בפקודה-אחת-מתוך-עורך-הקוד" class="level2">
@@ -5830,11 +5935,11 @@ Add to PATH</code></pre></li>
 <p>אם מופיע שם אחר, למשל באש, לחצו על החץ הקטן שליד סימן הפלוס בחלון הטרמינל, ובחרו:</p>
 <pre class="text"><code>PowerShell</code></pre></li>
 <li><p>בדקו שכלי ההתקנה קיים:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb474"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb474-1"><a href="#cb474-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb486"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb486-1"><a href="#cb486-1" aria-hidden="true" tabindex="-1"></a>winget <span class="op">--</span>version</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אמור להופיע מספר גרסה. אם מופיעה הודעה שהפקודה לא מוכרת, התקינו מהחנות של מיקרוסופט את האפליקציה הבאה, ונסו שוב:</p>
 <pre class="text"><code>App Installer</code></pre></li>
 <li><p>העתיקו את הפקודה הבאה לטרמינל, ולחצו על אנטר:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb476"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb476-1"><a href="#cb476-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb488"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb488-1"><a href="#cb488-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>raw<span class="op">.</span><span class="fu">githubusercontent</span><span class="op">.</span><span class="fu">com</span><span class="op">/</span>NadavAharoni<span class="op">/</span>intro-cs-python<span class="op">/</span>main<span class="op">/</span>setup<span class="op">/</span>install-windows<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><p>ההתקנה לוקחת כמה דקות. בזמן ההתקנה של גיט, חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p></li>
 <li><p>בסוף, הפקודה מדפיסה את הגרסאות של כל הכלים. אם מופיעה שורה עם המילה הבאה, קראו מה כתוב בה:</p>
@@ -5860,9 +5965,9 @@ Add to PATH</code></pre></li>
 <ol type="1">
 <li><p>בעורך, פתחו טרמינל חדש. הפעם, בצד ימין של חלון הטרמינל אמור להופיע השם "באש".</p></li>
 <li><p>הריצו את שלוש הפקודות הבאות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb479"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb479-1"><a href="#cb479-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb479-2"><a href="#cb479-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb479-3"><a href="#cb479-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb491"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb491-1"><a href="#cb491-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb491-2"><a href="#cb491-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb491-3"><a href="#cb491-3" aria-hidden="true" tabindex="-1"></a><span class="ex">code</span> <span class="at">--version</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>כל פקודה צריכה להדפיס מספר גרסה. גרסת פייתון צריכה להיות 3.12 או חדשה יותר.</p></li>
 <li><p>ודאו גם שכל הבדיקות מרשימת הבדיקה שבסוף דרך א עוברות.</p></li>
 </ol>
@@ -5873,23 +5978,23 @@ Add to PATH</code></pre></li>
 <p>זו אותה התקנה, בלי הסקריפט. השתמשו בה רק אם הסקריפט לא עבד, או אם אתם רוצים לראות כל שלב בנפרד. הריצו כל פקודה בנפרד בטרמינל של העורך, וחכו שתסתיים לפני הפקודה הבאה. אם כלי ההתקנה שואל אם אתם מסכימים לתנאי השימוש, הקלידו את האות Y ולחצו על אנטר.</p>
 <ol type="1">
 <li><p>פייתון. הפקודה מתקינה את פייתון רק עבור המשתמש שלכם, ומוסיפה אותו לנתיב החיפוש של הפקודות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb480"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb480-1"><a href="#cb480-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb492"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb492-1"><a href="#cb492-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Python<span class="op">.</span><span class="fu">Python</span><span class="op">.</span><span class="dv">3.14</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/quiet InstallAllUsers=0 PrependPath=1 Include_launcher=0 Include_test=0"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>גיט לחלונות, עם ההגדרות של הקורס. חלונות ישאל אם לאשר שינויים במחשב. אשרו.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb481"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb481-1"><a href="#cb481-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb493"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb493-1"><a href="#cb493-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Git<span class="op">.</span><span class="fu">Git</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /NOCANCEL /SP- /COMPONENTS=icons,ext\reg\shellhere,assoc,assoc_sh,gitlfs,windowsterminal /o:EditorOption=VisualStudioCode /o:DefaultBranchOption=main /o:PathOption=Cmd"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>התוסף של פייתון לעורך:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb482"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb482-1"><a href="#cb482-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb494"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb494-1"><a href="#cb494-1" aria-hidden="true" tabindex="-1"></a>code <span class="op">--</span>install-extension ms-python<span class="op">.</span><span class="fu">python</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>סגרו את העורך לגמרי ופתחו אותו מחדש.</p></li>
 <li><p>הגדירו את "גיט באש" כטרמינל ברירת המחדל בעורך, כמו בסעיף 3 של חלק ד בדרך א.</p></li>
 </ol>
 <p>אם גם עורך הקוד עצמו לא הותקן, אפשר להתקין אותו באותה דרך, מחלון של הטרמינל של חלונות:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb483"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb483-1"><a href="#cb483-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb495"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb495-1"><a href="#cb495-1" aria-hidden="true" tabindex="-1"></a>winget install <span class="op">--</span>exact <span class="op">--</span>id Microsoft<span class="op">.</span><span class="fu">VisualStudioCode</span> <span class="op">--</span>source winget <span class="op">--</span>override <span class="st">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="אם-משהו-לא-עובד-1" class="level3">
 <h3 class="anchored" data-anchor-id="אם-משהו-לא-עובד-1">אם משהו לא עובד</h3>
 <section id="פייתון-מדפיס-גרסה-ישנה" class="level4">
 <h4 class="anchored" data-anchor-id="פייתון-מדפיס-גרסה-ישנה">פייתון מדפיס גרסה ישנה</h4>
 <p>כנראה שמותקנת אצלכם גרסה ישנה של פייתון, וחלונות מוצא אותה לפני הגרסה החדשה. הפקודה הבאה, בטרמינל של חלונות, מציגה את כל הגרסאות שחלונות מוצא, לפי הסדר שבו הוא מחפש:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb484"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb484-1"><a href="#cb484-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb496"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb496-1"><a href="#cb496-1" aria-hidden="true" tabindex="-1"></a><span class="fu">where</span><span class="op">.</span><span class="fu">exe</span> python</span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>אפשר להסיר את הגרסה הישנה בהגדרות של חלונות, בדף של האפליקציות המותקנות. אם אתם לא בטוחים מה להסיר, היעזרו במרצה.</p>
 </section>
 <section id="מופיעה-הודעה-שמציעה-להתקין-פייתון-מהחנות" class="level4">
@@ -5928,9 +6033,9 @@ Add to PATH</code></pre></li>
 <section id="חלק-ג-בדיקה-1" class="level3">
 <h3 class="anchored" data-anchor-id="חלק-ג-בדיקה-1">חלק ג: בדיקה</h3>
 <p>בטרמינל שבתחתית העורך, הריצו:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb490"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb490-1"><a href="#cb490-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
-<span id="cb490-2"><a href="#cb490-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
-<span id="cb490-3"><a href="#cb490-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb502"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb502-1"><a href="#cb502-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">--version</span></span>
+<span id="cb502-2"><a href="#cb502-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb502-3"><a href="#cb502-3" aria-hidden="true" tabindex="-1"></a><span class="bu">pwd</span></span></code></pre></div><button title="העתק ללוח" class="code-copy-button"><i class="bi"></i></button></div>
 <p>שתי הפקודות הראשונות צריכות להדפיס מספר גרסה. הפקודה האחרונה מדפיסה את התיקייה שבה אתם עובדים.</p>
 </section>
 <section id="חלק-ד-מה-שונה-מהתרגילים" class="level3">
